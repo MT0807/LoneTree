@@ -267,6 +267,147 @@
         "zh": "在我们为 The Row 构思的模拟营销活动中，我认为应该聚焦产品细节。视觉素材可以突出面料和版型，这样有助于吸引重视品质的客户。"
       },
       "review": "先朗读例句，再用自己的话介绍一个熟悉的产品。不必填空，也不必逐字背诵；重点回顾 focus on、highlight 和 appeal to 的用法。"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "把产品特点讲具体：廓形、版型与质感",
+      "subtitle": "Day 02 / Product Language",
+      "intro": "从“很好看”走到具体描述。今天练习如何告诉摄影师：产品有什么特点、镜头应该拍出什么。",
+      "note": "以下为围绕 The Row 构思的模拟拍摄讨论，不代表品牌实际产品或营销计划。英式音标已参照 Cambridge Dictionary 核实；例句继续统一使用 Tessa。",
+      "items": [
+        {
+          "type": "word",
+          "term": "silhouette",
+          "ipa": "ˌsɪl.uˈet",
+          "meaning": "廓形；整体轮廓",
+          "en": "The coat has a clean silhouette that works well in a full-length shot.",
+          "zh": "这件大衣的廓形简洁，很适合用全身镜头呈现。",
+          "variants": [
+            "a clean silhouette — 简洁的廓形",
+            "an oversized silhouette — 宽大的廓形"
+          ],
+          "note": "描述服装整体轮廓时用 silhouette，而不是只说 shape。音标为英式；朗读固定使用设备上的 Tessa。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/silhouette",
+          "id": "d02-1"
+        },
+        {
+          "type": "word",
+          "term": "texture",
+          "ipa": "ˈteks.tʃə",
+          "meaning": "质感；表面纹理",
+          "en": "A close-up will help viewers see the texture of the wool.",
+          "zh": "特写能帮助观众看清羊毛的质感。",
+          "variants": [
+            "the texture of the fabric — 面料的质感",
+            "a soft texture — 柔软的质感"
+          ],
+          "note": "texture 描述材质表面的触感或视觉纹理；fabric 指面料本身。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/texture",
+          "id": "d02-2"
+        },
+        {
+          "type": "word",
+          "term": "fit",
+          "ipa": "fɪt",
+          "meaning": "（服装的）合身程度；版型",
+          "en": "We need a side view to show the fit of the jacket.",
+          "zh": "我们需要一个侧面镜头来展示夹克的版型。",
+          "variants": [
+            "a relaxed fit — 宽松版型",
+            "a slim fit — 修身版型"
+          ],
+          "note": "作名词时可以说 the fit of the jacket；作动词时 This jacket fits well 表示这件夹克很合身。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/fit",
+          "id": "d02-3"
+        },
+        {
+          "type": "word",
+          "term": "proportion",
+          "ipa": "prəˈpɔː.ʃən",
+          "meaning": "比例；各部分的大小关系",
+          "en": "The shorter jacket changes the proportion of the whole outfit.",
+          "zh": "较短的夹克改变了整套造型的比例。",
+          "variants": [
+            "balanced proportions — 协调的比例",
+            "play with proportions — 尝试不同的比例组合"
+          ],
+          "note": "谈造型各部分的相对大小时，经常使用复数 proportions。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/proportion",
+          "id": "d02-4"
+        },
+        {
+          "type": "word",
+          "term": "drape",
+          "ipa": "dreɪp",
+          "meaning": "（面料的）垂感；垂落方式",
+          "en": "Let’s film the dress in motion to show the drape of the fabric.",
+          "zh": "我们拍一下裙子移动时的样子，展示面料的垂感吧。",
+          "variants": [
+            "the drape of the fabric — 面料的垂感",
+            "drape naturally — 自然垂落"
+          ],
+          "note": "可作名词或动词。这里的 drape 是名词，强调布料如何垂落，而不只是是否柔软。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/drape",
+          "id": "d02-5"
+        },
+        {
+          "type": "phrase",
+          "term": "draw attention to…",
+          "meaning": "将注意力引向……",
+          "en": "The lighting should draw attention to the texture of the fabric.",
+          "zh": "灯光应该把注意力引向面料的质感。",
+          "variants": [
+            "draw attention to the neckline — 突出领口",
+            "draw attention to the stitching — 让人注意到缝线"
+          ],
+          "note": "与昨天的 highlight 含义接近；draw attention to 后面接你希望观众注意的部分。",
+          "id": "d02-6"
+        },
+        {
+          "type": "phrase",
+          "term": "capture the movement of…",
+          "meaning": "捕捉……的动态",
+          "en": "A short video can capture the movement of the skirt as the model walks.",
+          "zh": "短视频可以捕捉模特走动时裙子的动态。",
+          "variants": [
+            "capture the movement of the fabric — 捕捉面料的动态",
+            "capture the movement of the sleeves — 捕捉衣袖的动态"
+          ],
+          "note": "给摄影或视频团队提需求时，说明要捕捉什么，以及在什么动作下呈现。",
+          "id": "d02-7"
+        },
+        {
+          "type": "phrase",
+          "term": "pair A with B",
+          "meaning": "将 A 与 B 搭配",
+          "en": "We could pair the oversized jacket with straight-leg trousers.",
+          "zh": "我们可以将这件宽大夹克与直筒裤搭配。",
+          "variants": [
+            "pair the coat with simple accessories — 将大衣与简洁配饰搭配",
+            "pair a fitted top with wide-leg trousers — 将合身上衣与阔腿裤搭配"
+          ],
+          "note": "讨论穿搭、造型和内容策划都能用。pair 后直接接单品，再用 with 引出另一件。",
+          "id": "d02-8"
+        },
+        {
+          "type": "phrase",
+          "term": "keep the focus on…",
+          "meaning": "让焦点保持在……",
+          "en": "For this mock shoot, let’s keep the focus on the clothes and use a simple background.",
+          "zh": "这次模拟拍摄，我们用简洁的背景，让焦点保持在服装上。",
+          "variants": [
+            "keep the focus on product details — 让焦点保持在产品细节上",
+            "keep the focus on the silhouette — 让焦点保持在廓形上"
+          ],
+          "note": "比 focus on 多了一层保持、不被其他元素分散注意力的意思。",
+          "id": "d02-9"
+        }
+      ],
+      "reading": {
+        "en": "For our mock shoot for The Row, I suggest a simple background. We could pair an oversized jacket with straight-leg trousers and start with a full-length shot to show the silhouette. A close-up would draw attention to the texture of the fabric. Then we could capture the movement of the sleeves as the model walks. This would keep the focus on the clothes while showing how they look in motion.",
+        "zh": "在我们为 The Row 构思的模拟拍摄中，我建议用简洁的背景。我们可以将一件宽大夹克与直筒裤搭配，先用全身镜头展示廓形，再用特写把注意力引向面料质感。然后可以捕捉模特行走时衣袖的动态。这样既能让焦点保持在服装上，又能展示服装在动态中的样子。"
+      },
+      "review": "一小时安排：10 分钟复习昨天的 focus on、highlight、appeal to；10 分钟阅读今天的 5 个单词与音标；10 分钟用 Tessa 听例句并跟读；20 分钟选身边一件衣服，口头描述廓形、版型与质感，再说清楚想拍什么镜头；10 分钟把你的想法整理成一段 80–100 词的拍摄建议。不要逐字背诵，也无需填空。"
     }
   ]
 }
