@@ -408,6 +408,262 @@
         "zh": "在我们为 The Row 构思的模拟拍摄中，我建议用简洁的背景。我们可以将一件宽大夹克与直筒裤搭配，先用全身镜头展示廓形，再用特写把注意力引向面料质感。然后可以捕捉模特行走时衣袖的动态。这样既能让焦点保持在服装上，又能展示服装在动态中的样子。"
       },
       "review": "一小时安排：10 分钟复习昨天的 focus on、highlight、appeal to；10 分钟阅读今天的 5 个单词与音标；10 分钟用 Tessa 听例句并跟读；20 分钟选身边一件衣服，口头描述廓形、版型与质感，再说清楚想拍什么镜头；10 分钟把你的想法整理成一段 80–100 词的拍摄建议。不要逐字背诵，也无需填空。"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "把品牌说清楚：身份、故事与辨识度",
+      "subtitle": "Day 03 / Brand Identity",
+      "intro": "产品有什么特点之外，还要说明这些特点如何组成一个让人记住的品牌。今天练习用清楚的语言连接产品与品牌故事。",
+      "note": "所有品牌情境均为模拟工作讨论，不代表 Prada 或 The Row 的真实策略。单词采用英式音标，例句统一由 Tessa 朗读。",
+      "items": [
+        {
+          "type": "word",
+          "term": "identity",
+          "ipa": "aɪˈden.tə.ti",
+          "meaning": "身份；品牌识别",
+          "en": "The visuals should express a clear brand identity.",
+          "zh": "视觉素材应该传达清晰的品牌识别。",
+          "variants": [
+            "brand identity — 品牌识别",
+            "visual identity — 视觉识别"
+          ],
+          "note": "identity 是品牌是谁及如何被识别；不只是一个 logo。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/identity",
+          "id": "d03-1"
+        },
+        {
+          "type": "word",
+          "term": "heritage",
+          "ipa": "ˈher.ɪ.tɪdʒ",
+          "meaning": "传承；历史积淀",
+          "en": "We need evidence before we make claims about the brand’s heritage.",
+          "zh": "在讲述品牌传承之前，我们需要有据可查的信息。",
+          "variants": [
+            "brand heritage — 品牌传承",
+            "cultural heritage — 文化遗产"
+          ],
+          "note": "讲品牌历史必须核实；heritage 不等于单纯的复古风格。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/heritage",
+          "id": "d03-2"
+        },
+        {
+          "type": "word",
+          "term": "narrative",
+          "ipa": "ˈnær.ə.tɪv",
+          "meaning": "叙事；贯穿内容的故事",
+          "en": "The campaign needs a narrative that connects the product to everyday life.",
+          "zh": "营销活动需要一条将产品与日常生活连接起来的叙事。",
+          "variants": [
+            "brand narrative — 品牌叙事",
+            "a clear narrative — 清晰的叙事"
+          ],
+          "note": "比一个独立小故事更强调内容如何被组织和串联。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/narrative",
+          "id": "d03-3"
+        },
+        {
+          "type": "word",
+          "term": "signature",
+          "ipa": "ˈsɪɡ.nə.tʃə",
+          "meaning": "标志性的；签名",
+          "en": "A signature detail can make a simple product easier to recognise.",
+          "zh": "一个标志性细节可以让简洁的产品更容易被认出。",
+          "variants": [
+            "signature detail — 标志性细节",
+            "signature style — 标志性风格"
+          ],
+          "note": "这里作形容词，指具有辨识度、能代表某个品牌或个人的特征。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/signature",
+          "id": "d03-4"
+        },
+        {
+          "type": "word",
+          "term": "distinctive",
+          "ipa": "dɪˈstɪŋk.tɪv",
+          "meaning": "独特且易于辨认的",
+          "en": "We need a distinctive visual idea, not just a different colour.",
+          "zh": "我们需要一个有辨识度的视觉创意，而不仅是换一种颜色。",
+          "variants": [
+            "a distinctive style — 有辨识度的风格",
+            "a distinctive silhouette — 有辨识度的廓形"
+          ],
+          "note": "different 只是不同；distinctive 强调能让人辨认出来的特征。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/distinctive",
+          "id": "d03-5"
+        },
+        {
+          "type": "phrase",
+          "term": "stay true to…",
+          "meaning": "忠于……；保持……的本色",
+          "en": "The new visuals should stay true to the brand’s identity.",
+          "zh": "新的视觉素材应该保持品牌本色。",
+          "variants": [
+            "stay true to the original idea — 忠于最初的创意",
+            "stay true to our values — 坚持我们的价值观"
+          ],
+          "note": "讨论创新是否偏离原来的方向时很实用。",
+          "id": "d03-6"
+        },
+        {
+          "type": "phrase",
+          "term": "tell the story behind…",
+          "meaning": "讲述……背后的故事",
+          "en": "Let’s tell the story behind the design through a short interview.",
+          "zh": "我们通过一段简短采访来讲述设计背后的故事吧。",
+          "variants": [
+            "tell the story behind the collection — 讲述系列背后的故事",
+            "tell the story behind the material — 讲述材料背后的故事"
+          ],
+          "note": "可接设计、材料、系列等具体对象，让故事有明确的落点。",
+          "id": "d03-7"
+        },
+        {
+          "type": "phrase",
+          "term": "bring … to life",
+          "meaning": "让……生动呈现",
+          "en": "A short film could bring the creative idea to life.",
+          "zh": "一支短片可以让创意生动呈现。",
+          "variants": [
+            "bring the narrative to life — 让叙事生动呈现",
+            "bring the concept to life — 将概念生动呈现"
+          ],
+          "note": "指通过具体表现形式让想法变得可感知。",
+          "id": "d03-8"
+        }
+      ],
+      "reading": {
+        "en": "For our mock Prada presentation, let’s begin with a clear creative idea rather than a list of adjectives. We can explain the product details first and then tell the story behind our design concept. The visuals should stay true to the identity we define for this exercise. A distinctive silhouette could become the starting point for the narrative. A short film could then bring that idea to life without making unsupported claims about the brand’s history.",
+        "zh": "在我们模拟的 Prada 提案中，先从一个清晰的创意出发，而不是罗列形容词。我们可以先解释产品细节，再讲述设计概念背后的故事。视觉素材应该忠于这次练习中我们设定的品牌识别。有辨识度的廓形可以成为叙事起点，然后通过短片让创意生动呈现，同时避免对品牌历史作出没有依据的陈述。"
+      },
+      "review": "60 分钟：复习前两天词组 10 分钟；学习五个新词和音标 10 分钟；听例句跟读 10 分钟；选一个真实产品，构思一段明确标为模拟的品牌叙事 20 分钟；用 80–100 词整理你的想法 10 分钟。分清产品事实和你自己的创意提案。"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "把修改意见说清楚：语气、信息与确认",
+      "subtitle": "Day 04 / Product Copy & Feedback",
+      "intro": "今天将产品与品牌语言用到一次实际协作：看文案、解释修改原因、确认下一步。既保留想法，也让同事知道怎么改。",
+      "note": "所有品牌情境均为模拟工作讨论，不代表 Prada 或 The Row 的真实策略。单词采用英式音标，例句统一由 Tessa 朗读。",
+      "items": [
+        {
+          "type": "word",
+          "term": "tone",
+          "ipa": "təʊn",
+          "meaning": "语气；表达基调",
+          "en": "The tone feels too formal for this social media post.",
+          "zh": "这条社交媒体内容的语气感觉过于正式。",
+          "variants": [
+            "tone of voice — 品牌表达语气",
+            "a warm tone — 温暖的语气"
+          ],
+          "note": "这里指表达给人的感觉，不是音量或声音高低。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/tone",
+          "id": "d04-1"
+        },
+        {
+          "type": "word",
+          "term": "message",
+          "ipa": "ˈmes.ɪdʒ",
+          "meaning": "信息；想传达的核心内容",
+          "en": "The main message should be clear in the first sentence.",
+          "zh": "第一句话就应该把核心信息说清楚。",
+          "variants": [
+            "key message — 核心信息",
+            "a clear message — 清晰的信息"
+          ],
+          "note": "营销里的 message 常指希望受众记住的意思，而不只是聊天消息。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/message",
+          "id": "d04-2"
+        },
+        {
+          "type": "word",
+          "term": "draft",
+          "ipa": "drɑːft",
+          "meaning": "草稿；起草",
+          "en": "I’ll send you the first draft of the product description this afternoon.",
+          "zh": "我今天下午会把产品描述的初稿发给你。",
+          "variants": [
+            "a first draft — 初稿",
+            "draft a caption — 起草一条配文"
+          ],
+          "note": "可作名词或动词；草稿还未定稿，不代表已经获批发布。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/draft",
+          "id": "d04-3"
+        },
+        {
+          "type": "word",
+          "term": "revision",
+          "ipa": "rɪˈvɪʒ.ən",
+          "meaning": "修改；修订版本",
+          "en": "This revision makes the product benefit easier to understand.",
+          "zh": "这次修改让产品的好处更容易理解。",
+          "variants": [
+            "a minor revision — 小幅修改",
+            "request a revision — 要求修改"
+          ],
+          "note": "给出 revision 的具体目标，比只说 change it 更容易执行。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/revision",
+          "id": "d04-4"
+        },
+        {
+          "type": "word",
+          "term": "approval",
+          "ipa": "əˈpruː.vəl",
+          "meaning": "批准；审核通过",
+          "en": "We need final approval before we publish the post.",
+          "zh": "发布内容之前，我们需要最终审批。",
+          "variants": [
+            "final approval — 最终审批",
+            "send for approval — 送审"
+          ],
+          "note": "approval 是名词；动词是 approve。常用 approval of 或 approval for 表达批准对象或用途。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/approval",
+          "id": "d04-5"
+        },
+        {
+          "type": "phrase",
+          "term": "make … more concise",
+          "meaning": "让……更简洁",
+          "en": "Could we make the opening paragraph more concise?",
+          "zh": "我们能把开头这段写得更简洁一些吗？",
+          "variants": [
+            "make the caption more concise — 让配文更简洁",
+            "make the description more concise — 让描述更简洁"
+          ],
+          "note": "Could we… 是协作讨论中自然、礼貌的修改建议。",
+          "id": "d04-6"
+        },
+        {
+          "type": "phrase",
+          "term": "get … across",
+          "meaning": "把……传达清楚",
+          "en": "The caption needs to get the main benefit across more clearly.",
+          "zh": "这条配文需要更清楚地传达产品的主要好处。",
+          "variants": [
+            "get the message across — 把信息传达清楚",
+            "get the idea across — 把想法传达清楚"
+          ],
+          "note": "既能用于文案，也能用于汇报和日常解释。",
+          "id": "d04-7"
+        },
+        {
+          "type": "phrase",
+          "term": "sign off on…",
+          "meaning": "正式批准……；确认定稿",
+          "en": "Could you sign off on the final copy by Friday?",
+          "zh": "你能在周五前确认最终文案吗？",
+          "variants": [
+            "sign off on the visuals — 确认视觉素材",
+            "sign off on the revised version — 批准修改后的版本"
+          ],
+          "note": "表达正式批准；如果只是希望对方提意见，用 review 或 share your feedback 更准确。",
+          "id": "d04-8"
+        }
+      ],
+      "reading": {
+        "en": "Thanks for sharing the first draft. The product details are clear, and I like the focus on texture. Could we make the opening paragraph more concise? I think a warmer tone would help us get the main benefit across. Please keep the fabric details and remove any claims we cannot support. Once the revision is ready, I’ll send it to the brand team for approval. Could we aim to get the final copy signed off by Friday?",
+        "zh": "谢谢你发来初稿。产品细节很清楚，我也喜欢突出质感这个方向。我们能把开头写得更简洁一点吗？我认为更温暖的语气有助于把主要好处传达清楚。请保留面料细节，并删去任何无法证实的说法。修改稿准备好后，我会提交给品牌团队审批。我们能争取在周五前完成最终文案确认吗？"
+      },
+      "review": "60 分钟：回顾前三天最顺手的表达 10 分钟；学新词与音标 10 分钟；听例句并模仿礼貌语气 10 分钟；为一件熟悉的产品写 60–80 词模拟文案，再用英文提出三条具体修改建议 20 分钟；整理成一条包含修改目标、负责人和截止时间的工作消息 10 分钟。无需填空。"
     }
   ]
 }
