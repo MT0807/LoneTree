@@ -1,10 +1,11 @@
 const folders = [
   {
-    id: "websites", number: "01", initials: "WEB", color: "orange", title: "网页案例", subtitle: "先看完整的网站怎么组织", count: "02 SOURCES",
+    id: "websites", number: "01", initials: "WEB", color: "orange", title: "网页案例", subtitle: "先看完整的网站怎么组织", count: "02 SOURCES · 01 CASE",
     intro: "从真实网站观察版式、图像比例、首屏节奏和信息层级。别急着复制某个漂亮按钮，先问它为什么放在那里。",
     resources: [
       {name:"Recent", image:"images/recent.webp", url:"https://recent.design/", origin:"黄大飘 v2.0", text:"按网站类型与行业浏览真实网页案例，也能继续查看页面的结构、视觉风格和技术线索。适合做项目开始时的参考采样。"},
-      {name:"Minimal Gallery", image:"images/minimal-gallery.webp", url:"https://minimal.gallery/", origin:"黄大飘 v2.0", text:"持续更新的精选网站图库。适合研究留白、字级、图文关系和简洁页面如何保持辨识度。"}
+      {name:"Minimal Gallery", image:"images/minimal-gallery.webp", url:"https://minimal.gallery/", origin:"黄大飘 v2.0", text:"持续更新的精选网站图库。适合研究留白、字级、图文关系和简洁页面如何保持辨识度。"},
+      {name:"雪线影像档案 · 课堂案例", image:"ogon-case/media/4U7A3167.jpg", url:"ogon-case/", origin:"OGON.ES 参考案例", text:"参考 OGON Works 的字标开场和作品浏览方式，以九段自有雪山视频重做的可交互案例。点击进入，体验网格与列表切换及短片播放。"}
     ],
     notes:["先选与自己项目目的相近的案例，保存整页和手机端画面。","用三个词描述它的视觉气质，再指出字、图、留白分别如何支持这个气质。","只提取一条可复用规则；不要把整个页面当模板照搬。"],
     task:"从两个网站各选一个案例。写下首屏最先看到什么、为什么先看到它，以及手机端的阅读顺序。"

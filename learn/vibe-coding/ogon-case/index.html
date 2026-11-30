@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#efeee9">
+<meta name="description" content="LoneTree Vibe Coding 影像网站案例：参考 OGON Works 的开场字标与作品浏览方式，以九段雪山影像素材构成。">
+<title>雪线影像档案 | LoneTree Vibe Coding 案例</title>
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<div class="intro" id="intro" aria-label="LoneTree 字标显现动画"><div class="intro-logo" aria-hidden="true"><span class="intro-line"><b>LONE</b></span><span class="intro-line"><b>TREE<span class="dot">.</span></b></span></div><div class="intro-meta"><span>FIELD FILMS / 2026</span><span>AN IMAGE ARCHIVE</span></div><button id="skip-intro" class="skip-intro" type="button">跳过开场 ↗</button></div>
+<header class="header"><a class="wordmark" href="#top" aria-label="LoneTree 雪线影像档案首页">LONE<span>TREE.</span></a><nav aria-label="页面导航"><a href="#works">影像</a><a href="#about">关于</a><a href="../workflow/">返回教程 ↗</a></nav><span class="header-index">LT / 09</span></header>
+<main id="top"><section class="hero"><div class="hero-video"><video id="hero-film" src="media/4U7A3167.mp4" poster="media/4U7A3167.jpg" autoplay muted loop playsinline preload="metadata" aria-label="雪山主视觉短片"></video><div class="hero-shade"></div></div><div class="hero-top"><span>INDEPENDENT FILM NOTES</span><span>01—09 / ALPINE STUDIES</span></div><div class="hero-title"><p>九段山中片刻</p><h1>雪线之间<span>。</span></h1><div><span>从清晨的山脊到夜色里的灯火。<br>在九段短片里，重新看见路上的停顿。</span><a href="#works">浏览影像 <i>↓</i></a></div></div><div class="hero-bottom"><span>FILMED IN MOTION</span><span>SCROLL TO DISCOVER ↓</span></div></section>
+<section class="works-section" id="works"><div class="section-heading"><div><p class="overline">LONETREE / MOVING IMAGE</p><h2>影像档案<span> / 09</span></h2><p class="section-desc">同一段旅程里的不同距离。将鼠标移到画面上预览，点击观看完整片段。</p></div><div class="view-toggle" role="group" aria-label="作品视图"><button type="button" id="grid-view" aria-pressed="true">GRID <span>▦</span></button><button type="button" id="list-view" aria-pressed="false">LIST <span>☷</span></button></div></div><div class="works-grid" id="works-grid" aria-label="九段影像作品"></div></section>
+<section class="about" id="about"><div class="about-number">CASE STUDY / 01</div><div><p class="overline">REFERENCE → OWN MATERIAL</p><h2>一个参考，<br>一组自己的画面。</h2><p>这个课堂案例参考 <a href="https://ogon.es/works" target="_blank" rel="noopener noreferrer">OGON.ES / Works ↗</a> 的开场字标显现、简洁导航，以及网格与列表两种浏览方式。页面使用 LoneTree 字标和你提供的九段雪山素材，动效、排版与交互由此重新制作。</p><p>可以观察：开场如何交代身份；首屏影像如何建立气氛；作品信息怎样在悬停、列表与播放界面中逐层出现。</p><a class="tutorial-link" href="../workflow/">返回 Vibe Coding 制作顺序 ↗</a></div></section></main>
+<footer><span>LONETREE / FIELD FILMS</span><a href="#top">回到顶部 ↑</a><a href="../../">LEARN ↗</a></footer>
+<dialog id="film-dialog" class="film-dialog" aria-label="影像播放器"><div class="dialog-top"><span id="dialog-index">01 / 09</span><button id="close-dialog" type="button" aria-label="关闭影像">关闭 ×</button></div><video id="dialog-video" controls playsinline preload="none"></video><div class="dialog-bottom"><div><small>FIELD FILM</small><h3 id="dialog-title"></h3><p id="dialog-description"></p></div><div class="dialog-actions"><button id="previous-film" type="button">← 上一段</button><button id="next-film" type="button">下一段 →</button></div></div></dialog>
+</body></html>
