@@ -1,0 +1,8 @@
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const layers = [...document.querySelectorAll('[data-parallax]')];
+let queued = false;
+function updateParallax(){queued=false;if(reduceMotion.matches)return;const h=innerHeight;for(const el of layers){const rect=el.parentElement.getBoundingClientRect();if(rect.bottom<0||rect.top>h)continue;const progress=(h/2-(rect.top+rect.height/2))/h;const distance=Math.max(-85,Math.min(85,progress*Number(el.dataset.parallax)*340));el.style.translate=`0 ${distance.toFixed(1)}px`;}}
+function queueParallax(){if(!queued){queued=true;requestAnimationFrame(updateParallax)}}
+addEventListener('scroll',queueParallax,{passive:true});addEventListener('resize',queueParallax);reduceMotion.addEventListener?.('change',()=>{if(reduceMotion.matches)layers.forEach(el=>el.style.translate='');else queueParallax()});queueParallax();
+const sections=[...document.querySelectorAll('section[id]')];const navLinks=[...document.querySelectorAll('.step-nav a')];const observer=new IntersectionObserver(entries=>{const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(visible)navLinks.forEach(a=>a.classList.toggle('active',a.hash==='#'+visible.target.id))},{rootMargin:'-25% 0px -55% 0px',threshold:[0,.1,.3,.6]});sections.forEach(s=>observer.observe(s));
+const copy=document.getElementById('copy-prompt');copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('prompt-text').innerText);copy.textContent='已复制 ✓';setTimeout(()=>copy.textContent='复制提示词',2200)}catch{copy.textContent='请选择文字复制';setTimeout(()=>copy.textContent='复制提示词',2200)}});

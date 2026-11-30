@@ -75,6 +75,11 @@ const folders = [
     ],
     notes:["01 / 准备产品素材：正面、侧面和细节图；确定颜色、材质与三个展示重点。","02 / 选画面方案：固定镜头可做图片序列；需要自由旋转和点选细节时使用真实 3D 模型。","03 / 设计滚动分镜：首屏建立产品形象，中段依次展示结构与材质，结尾给出明确按钮。","04 / 让 AI 实现并逐段检查：文字可读、滚动可倒退、手机端流畅，并照顾减少动态效果的设置。","05 / 部署前压缩素材，检查加载速度、链接和触屏操作。"],
     task:"选一件产品，写出 3 段滚动分镜与每段镜头动作。先做可滚动的静态草稿，再让 AI 接入图片序列或 GLB 模型；用手机和电脑各检查一次。"
+  },
+  {
+    id: "workflow", number: "08", initials: "GO", color: "orange", title: "Vibe Coding 制作顺序", subtitle: "从网站目的、视觉参考到动画、提示词与上线", count: "GUIDE / 08 STEPS",
+    intro: "一页走完从想法到上线的工作流程。",
+    resources: [], notes: [], task: ""
   }
 ];
 
@@ -125,7 +130,7 @@ function renderFolder(index) {
 function renderRoute() {
   const slug = decodeURIComponent(location.hash.slice(1));
   const index = folders.findIndex(folder => folder.id === slug);
-  if (index >= 0) renderFolder(index);
+  if (index >= 0) { if (folders[index].id === "workflow") { location.replace("workflow/"); return; } renderFolder(index); }
   else {
     archive.hidden = false;
     reader.hidden = true;
@@ -136,7 +141,7 @@ function renderRoute() {
 
 grid.addEventListener("click", event => {
   const card = event.target.closest(".folder-card");
-  if (card) location.hash = card.dataset.id;
+  if (card) { if (card.dataset.id === "workflow") location.href = "workflow/"; else location.hash = card.dataset.id; }
 });
 document.getElementById("reader-back").addEventListener("click", () => { location.hash = "files"; });
 prevButton.addEventListener("click", () => { if (!prevButton.disabled) location.hash = folders[Number(prevButton.dataset.index)].id; });
