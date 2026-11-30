@@ -1,0 +1,8 @@
+const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)');
+const layers=[...document.querySelectorAll('.parallax-scene [data-depth]')];
+let queued=false;
+function updateParallax(){queued=false;if(reduceMotion.matches)return;for(const layer of layers){const scene=layer.closest('.parallax-scene');const rect=scene.getBoundingClientRect();if(rect.bottom<0||rect.top>innerHeight)continue;const centered=(innerHeight/2-(rect.top+rect.height/2))/innerHeight;const shift=Math.max(-120,Math.min(120,centered*Number(layer.dataset.depth)*340));layer.style.setProperty('--shift',shift.toFixed(1)+'px')}}
+function queueParallax(){if(!queued){queued=true;requestAnimationFrame(updateParallax)}}
+addEventListener('scroll',queueParallax,{passive:true});addEventListener('resize',queueParallax);reduceMotion.addEventListener?.('change',()=>{if(reduceMotion.matches)layers.forEach(x=>x.style.removeProperty('--shift'));else queueParallax()});queueParallax();
+const chapters=[...document.querySelectorAll('.chapter[id]')],nav=[...document.querySelectorAll('.chapter-nav a')];function updateNav(){let active=null;for(const section of chapters){const r=section.getBoundingClientRect();if(r.top<innerHeight*.4&&r.bottom>80)active=section}nav.forEach(a=>a.classList.toggle('active',!!active&&a.hash==='#'+active.id))}addEventListener('scroll',updateNav,{passive:true});requestAnimationFrame(updateNav);
+document.querySelectorAll('[data-copy]').forEach(button=>{const label=button.textContent;button.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById(button.dataset.copy).innerText);button.textContent='已复制 ✓'}catch{button.textContent='请选择文字复制'}setTimeout(()=>button.textContent=label,2200)})});
