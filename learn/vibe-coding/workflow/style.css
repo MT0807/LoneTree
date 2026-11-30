@@ -2,3 +2,40 @@
 
 .classroom-case{display:grid;grid-template-columns:42% 1fr;background:#151819;color:#fff;margin-top:26px;min-height:240px;overflow:hidden}.classroom-case img{width:100%;height:100%;object-fit:cover}.classroom-case>span{display:flex;flex-direction:column;justify-content:space-between;padding:25px 30px}.classroom-case small{font-size:10px;letter-spacing:.15em;color:var(--lime);font-weight:900}.classroom-case strong{font-size:clamp(26px,3vw,44px);letter-spacing:-.06em}.classroom-case em{font-size:12px;line-height:1.6;color:#d0d2cc;font-style:normal}.classroom-case:hover strong{text-decoration:underline;text-decoration-color:var(--lime)}@media(max-width:650px){.classroom-case{grid-template-columns:1fr}.classroom-case img{height:190px}.classroom-case>span{min-height:185px;padding:20px}}
 .case-process{margin-top:48px;border-top:2px solid var(--ink);padding-top:18px}.case-process-head{display:flex;justify-content:space-between;gap:28px;align-items:baseline}.case-process-head small{font-size:10px;font-weight:900;letter-spacing:.14em;color:#777}.case-process-head h3{margin:0;font-size:clamp(24px,2.6vw,38px);letter-spacing:-.06em}.case-process-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:25px}.case-process-grid article{background:#fff;border:1px solid var(--line);padding:25px;min-height:220px}.case-process-grid span{font-size:10px;font-weight:900;letter-spacing:.12em;color:#a34e2a}.case-process-grid h4{font-size:23px;letter-spacing:-.05em;margin:24px 0 12px}.case-process-grid p{font-size:13px;line-height:1.8;color:#57585a;margin:0}.case-process-grid a{text-decoration:underline;text-underline-offset:3px;color:#111}.case-prompt-box{margin:16px 0 40px;background:#17191b;color:#e9ebea;box-shadow:10px 10px 0 var(--lime)}.case-prompt-head{display:flex;justify-content:space-between;align-items:center;gap:20px;border-bottom:1px solid #ffffff36;padding:16px 22px;font-size:11px;font-weight:900;letter-spacing:.08em;color:var(--lime)}.case-prompt-head button{border:0;background:var(--lime);padding:10px 14px;font-size:11px;font-weight:900;color:#111;white-space:nowrap;cursor:pointer}.case-prompt-box pre{margin:0;padding:24px;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.85 ui-monospace,SFMono-Regular,Menlo,"PingFang SC",monospace;max-height:560px;overflow:auto}@media(max-width:650px){.case-process-head{display:block}.case-process-head h3{margin-top:14px}.case-process-grid{grid-template-columns:1fr}.case-process-grid article{min-height:0}.case-prompt-head{padding:14px}.case-prompt-box pre{padding:18px;font-size:12px}}
+
+/* Classroom reference and keyframe case */
+.case-reference-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:16px 18px;background:#e6e5dd;border-left:4px solid var(--ink)}
+.case-reference-links span{font-size:11px;font-weight:900;letter-spacing:.08em;margin-right:9px}
+.case-reference-links a{padding:9px 12px;border:1px solid #b8b8b0;background:#f7f6f1;color:#111;font-size:12px;font-weight:800;text-decoration:none}
+.case-reference-links a:hover,.case-reference-links a:focus-visible{background:var(--lime)}
+.camera-case{padding:80px clamp(20px,6vw,90px) 110px;border-top:1px solid #ffffff3a}
+.camera-case-head{max-width:840px;margin-bottom:34px}
+.camera-case-head>span,.camera-result-copy>span,.camera-settings>div>span{font-size:11px;font-weight:900;letter-spacing:.16em;color:var(--lime)}
+.camera-case-head h3{font-size:clamp(33px,4.2vw,62px);letter-spacing:-.07em;line-height:1.12;margin:18px 0}
+.camera-case-head p{font-size:15px;line-height:1.85;color:#c0c4c3}
+.camera-frames{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.camera-frames figure{margin:0;background:#050505;border:1px solid #333;padding:28px;min-width:0}
+.camera-frames img{display:block;width:min(100%,330px);height:280px;object-fit:contain;margin:auto;image-rendering:auto}
+.camera-frames figcaption{display:flex;gap:12px;justify-content:space-between;border-top:1px solid #333;padding-top:15px;font-size:12px;color:#aeb4b2}
+.camera-frames figcaption b{color:#fff;white-space:nowrap}
+.camera-result{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(260px,.9fr);gap:36px;align-items:center;margin-top:16px;background:#050505;border:1px solid #333}
+.camera-video{padding:18px}
+.camera-video video{display:block;width:100%;max-height:640px;aspect-ratio:1;object-fit:contain;background:#000}
+.camera-result-copy{padding:35px 40px 35px 0}
+.camera-result-copy h4{font-size:clamp(30px,3.2vw,50px);letter-spacing:-.06em;margin:18px 0}
+.camera-result-copy p{font-size:14px;line-height:1.8;color:#bfc3c2}
+.camera-result-copy a{display:inline-block;color:#111;background:var(--lime);padding:12px 16px;margin-top:18px;font-size:13px;font-weight:900;text-decoration:none}
+.camera-settings{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr);gap:30px;margin-top:16px;padding:24px;background:#202426;border:1px solid #393d3e}
+.camera-settings figure{margin:0;min-width:0}
+.camera-settings img{display:block;width:100%;height:auto;border-radius:10px}
+.camera-settings figcaption{font-size:11px;color:#aeb4b2;margin-top:10px}
+.camera-settings h4{font-size:27px;letter-spacing:-.05em;margin:13px 0 17px}
+.camera-settings dl{margin:0}
+.camera-settings dl>div{display:grid;grid-template-columns:65px 1fr;gap:15px;border-top:1px solid #454949;padding:10px 0;font-size:13px}
+.camera-settings dt{color:#aeb4b2}.camera-settings dd{margin:0;font-weight:700}.camera-settings a{color:var(--lime)}
+.camera-settings p{font-size:12px;line-height:1.7;color:#aeb4b2}
+.camera-prompt{margin-top:16px;background:#080a0a;border:1px solid #393d3e}
+.camera-prompt pre{margin:0;padding:25px;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.85 ui-monospace,SFMono-Regular,Menlo,"PingFang SC",monospace}
+.camera-prompt>p{font-size:11px;color:#aeb4b2;line-height:1.6;padding:0 25px 20px;margin:0}
+@media(max-width:800px){.camera-result,.camera-settings{grid-template-columns:1fr}.camera-result-copy{padding:0 25px 30px}.camera-settings{gap:15px}}
+@media(max-width:650px){.camera-case{padding:58px 20px 80px}.camera-frames{grid-template-columns:1fr}.camera-frames figure{padding:14px}.camera-frames img{height:210px}.camera-frames figcaption{display:block}.camera-frames figcaption span{display:block;margin-top:5px}.camera-video{padding:10px}.camera-settings{padding:14px}.camera-prompt pre{padding:18px;font-size:12px}.camera-prompt>p{padding:0 18px 18px}.case-reference-links{align-items:flex-start}.case-reference-links span{width:100%}}
