@@ -664,6 +664,258 @@
         "zh": "谢谢你发来初稿。产品细节很清楚，我也喜欢突出质感这个方向。我们能把开头写得更简洁一点吗？我认为更温暖的语气有助于把主要好处传达清楚。请保留面料细节，并删去任何无法证实的说法。修改稿准备好后，我会提交给品牌团队审批。我们能争取在周五前完成最终文案确认吗？"
       },
       "review": "60 分钟：回顾前三天最顺手的表达 10 分钟；学新词与音标 10 分钟；听例句并模仿礼貌语气 10 分钟；为一件熟悉的产品写 60–80 词模拟文案，再用英文提出三条具体修改建议 20 分钟；整理成一条包含修改目标、负责人和截止时间的工作消息 10 分钟。无需填空。"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "综合场景：从产品特点到拍摄提案",
+      "subtitle": "Day 05 / Integrated Scenario",
+      "intro": "将前四天的表达串成一次完整工作沟通：谁会感兴趣、产品有什么特点、要拍什么、下一步由谁确认。今天不增加记忆负担，重点把熟悉的表达用起来。",
+      "note": "本课为模拟时尚营销工作场景，不代表 The Row 或 Prada 的真实产品、活动或策略。今天复用已学词汇，例句均为新编；保留英式音标，朗读固定使用 Tessa。",
+      "items": [
+        {
+          "type": "word",
+          "term": "positioning",
+          "meaning": "定位",
+          "en": "Before we choose the visuals, let’s agree on the positioning of this collection.",
+          "zh": "选择视觉素材之前，我们先对这个系列的定位达成一致吧。",
+          "variants": [
+            "brand positioning — 品牌定位",
+            "market positioning — 市场定位"
+          ],
+          "note": "复用第1天：定位决定我们希望消费者怎样理解产品。先明确定位，再讨论视觉方向。",
+          "id": "d05-1",
+          "ipa": "pəˈzɪʃənɪŋ"
+        },
+        {
+          "type": "word",
+          "term": "audience",
+          "meaning": "受众",
+          "en": "Our audience for this exercise is people looking for versatile workwear.",
+          "zh": "这次练习的受众是寻找百搭通勤服装的人。",
+          "variants": [
+            "target audience — 目标受众",
+            "a wider audience — 更广泛的受众"
+          ],
+          "note": "复用第1天：描述受众时可以说他们的需求，不必只说年龄。",
+          "id": "d05-2",
+          "ipa": "ˈɔːdiəns"
+        },
+        {
+          "type": "word",
+          "term": "silhouette",
+          "ipa": "ˌsɪl.uˈet",
+          "meaning": "廓形；整体轮廓",
+          "en": "The first shot should show the silhouette before we move to the details.",
+          "zh": "第一个镜头应该先展示廓形，再转向细节。",
+          "variants": [
+            "a clean silhouette — 简洁的廓形",
+            "an oversized silhouette — 宽大的廓形"
+          ],
+          "note": "复用第2天：silhouette 指整体轮廓，适合解释全身镜头的目的。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/silhouette",
+          "id": "d05-3"
+        },
+        {
+          "type": "word",
+          "term": "texture",
+          "ipa": "ˈteks.tʃə",
+          "meaning": "质感；表面纹理",
+          "en": "We need soft side lighting to make the texture visible.",
+          "zh": "我们需要柔和的侧光，让质感能被看清。",
+          "variants": [
+            "the texture of the fabric — 面料的质感",
+            "a soft texture — 柔软的质感"
+          ],
+          "note": "复用第2天：将产品特点与具体拍摄方法连接起来。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/texture",
+          "id": "d05-4"
+        },
+        {
+          "type": "word",
+          "term": "approval",
+          "ipa": "əˈpruː.vəl",
+          "meaning": "批准；审核通过",
+          "en": "I’ll send the revised proposal for approval after our meeting.",
+          "zh": "会议后我会把修改后的提案送审。",
+          "variants": [
+            "final approval — 最终审批",
+            "send for approval — 送审"
+          ],
+          "note": "复用第4天：send something for approval 表示送审，不代表已经批准。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/approval",
+          "id": "d05-5"
+        },
+        {
+          "type": "phrase",
+          "term": "focus on…",
+          "meaning": "聚焦于……；重点呈现……",
+          "en": "For this mock campaign, let’s focus on how the clothes work in everyday life.",
+          "zh": "这次模拟营销活动，我们重点呈现服装在日常生活中的穿着表现吧。",
+          "variants": [
+            "focus on product details — 聚焦产品细节",
+            "focus on the story behind the collection — 聚焦系列背后的故事"
+          ],
+          "note": "复用第1天：说清楚这一次活动最重要的呈现重点。",
+          "id": "d05-6"
+        },
+        {
+          "type": "phrase",
+          "term": "draw attention to…",
+          "meaning": "将注意力引向……",
+          "en": "A close-up could draw attention to the stitching without distracting from the overall look.",
+          "zh": "一个特写可以让人注意到缝线，同时不分散对整体造型的注意力。",
+          "variants": [
+            "draw attention to the neckline — 突出领口",
+            "draw attention to the stitching — 让人注意到缝线"
+          ],
+          "note": "复用第2天：先讲镜头，再解释它想引导观众注意什么。",
+          "id": "d05-7"
+        },
+        {
+          "type": "phrase",
+          "term": "sign off on…",
+          "meaning": "正式批准……；确认定稿",
+          "en": "Could the brand team sign off on the shot list before the shoot?",
+          "zh": "品牌团队能在拍摄前确认镜头清单吗？",
+          "variants": [
+            "sign off on the visuals — 确认视觉素材",
+            "sign off on the revised version — 批准修改后的版本"
+          ],
+          "note": "复用第4天：明确需要谁批准、批准什么，以及何时完成。",
+          "id": "d05-8"
+        }
+      ],
+      "reading": {
+        "en": "For our mock campaign for The Row, I suggest we start with the audience and the product. In this exercise, we want to reach people looking for versatile workwear. The creative direction should focus on how the clothes work in everyday life. We could open with a full-length shot to show the silhouette, then use soft side lighting and a close-up to draw attention to the texture. A short walking shot would show how the fabric moves. I would keep the background simple so the clothes remain the focus. The caption should explain one clear benefit instead of listing adjectives. Before the shoot, we need to confirm which product details are accurate and ask the brand team to sign off on the shot list. I’ll revise the proposal after this meeting and send it for approval. Could we confirm who will review it and when we can expect feedback?",
+        "zh": "在我们为 The Row 构思的模拟营销活动中，我建议先从受众和产品出发。这次练习希望触达寻找百搭通勤服装的人。创意方向应重点呈现服装在日常生活中的穿着表现。我们可以先用全身镜头展示廓形，再用柔和侧光和特写引导观众注意质感。一段行走镜头则展示面料如何随动作变化。我会保持背景简洁，让服装始终是焦点。配文应该解释一个明确的好处，而不是罗列形容词。拍摄前，我们需要确认哪些产品细节准确，并请品牌团队确认镜头清单。会议后我会修改提案并送审。我们能确认由谁审核，以及何时能收到反馈吗？"
+      },
+      "review": "60分钟综合任务：10分钟朗读本课8条例句；10分钟阅读中英提案并标出“受众—产品—镜头—审批”四部分；20分钟选一件熟悉的产品，准备一段2分钟英文提案，可看提纲，不逐字背诵；10分钟模拟回答“Why this audience?”和“What should the first shot show?”；最后10分钟写一条60–80词的会后消息，写清修改内容、负责人及你提出的截止时间。检查产品事实是否有依据，无法确认的内容明确写为设想。"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "每周复习：把模糊表达改成清楚的工作英语",
+      "subtitle": "Day 06 / Weekly Review",
+      "intro": "今天回顾前五天，不要求背新词。重点区分相近表达，复述一个完整想法，并用更具体的英语给出修改建议。",
+      "note": "本课为模拟时尚营销工作场景，不代表 The Row 或 Prada 的真实产品、活动或策略。今天复用已学词汇，例句均为新编；保留英式音标，朗读固定使用 Tessa。",
+      "items": [
+        {
+          "type": "word",
+          "term": "collection",
+          "meaning": "（服装或产品）系列",
+          "en": "The collection is the product range; the campaign is how we promote it.",
+          "zh": "collection 指产品系列；campaign 指我们如何推广它的营销活动。",
+          "variants": [
+            "launch a new collection — 推出新系列"
+          ],
+          "note": "复习第1天：不要把系列上新和推广活动都叫 collection。",
+          "id": "d06-1",
+          "ipa": "kəˈlekʃən"
+        },
+        {
+          "type": "word",
+          "term": "fit",
+          "ipa": "fɪt",
+          "meaning": "（服装的）合身程度；版型",
+          "en": "The fit is relaxed, but we still need to show how the jacket sits on the shoulders.",
+          "zh": "版型是宽松的，但我们仍需要展示夹克在肩部的穿着效果。",
+          "variants": [
+            "a relaxed fit — 宽松版型",
+            "a slim fit — 修身版型"
+          ],
+          "note": "复习第2天：fit 强调穿在身上的合身程度或版型；silhouette 强调整体轮廓。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/fit",
+          "id": "d06-2"
+        },
+        {
+          "type": "word",
+          "term": "identity",
+          "ipa": "aɪˈden.tə.ti",
+          "meaning": "身份；品牌识别",
+          "en": "The colour palette is one part of the brand identity, not the whole story.",
+          "zh": "配色只是品牌识别的一部分，并不是全部。",
+          "variants": [
+            "brand identity — 品牌识别",
+            "visual identity — 视觉识别"
+          ],
+          "note": "复习第3天：identity 不只指 logo 或单一视觉元素，也涉及整体的辨识与表达。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/identity",
+          "id": "d06-3"
+        },
+        {
+          "type": "word",
+          "term": "tone",
+          "ipa": "təʊn",
+          "meaning": "语气；表达基调",
+          "en": "The message is clear, but the tone could feel more welcoming.",
+          "zh": "信息是清楚的，但语气可以更亲切一些。",
+          "variants": [
+            "tone of voice — 品牌表达语气",
+            "a warm tone — 温暖的语气"
+          ],
+          "note": "复习第4天：message 是想传达什么，tone 是以什么语气传达。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/tone",
+          "id": "d06-4"
+        },
+        {
+          "type": "word",
+          "term": "draft",
+          "ipa": "drɑːft",
+          "meaning": "草稿；起草",
+          "en": "This is a draft for discussion, so the wording may still change.",
+          "zh": "这是一份供讨论的草稿，因此措辞还可能调整。",
+          "variants": [
+            "a first draft — 初稿",
+            "draft a caption — 起草一条配文"
+          ],
+          "note": "复习第4天：draft 不等于最终定稿，也不代表已获得发布批准。",
+          "ipaSource": "https://dictionary.cambridge.org/pronunciation/english/draft",
+          "id": "d06-5"
+        },
+        {
+          "type": "phrase",
+          "term": "appeal to…",
+          "meaning": "吸引……；受到……喜爱",
+          "en": "A clearer product benefit could help the post appeal to customers who value comfort.",
+          "zh": "更清楚的产品好处可以帮助这条内容吸引重视舒适度的客户。",
+          "variants": [
+            "appeal to fashion-conscious consumers — 吸引注重时尚的消费者",
+            "appeal to customers who value quality — 吸引重视品质的客户"
+          ],
+          "note": "对比 reach：reach 是触达，appeal to 是让对方感兴趣。看到了不等于喜欢。",
+          "id": "d06-6"
+        },
+        {
+          "type": "phrase",
+          "term": "keep the focus on…",
+          "meaning": "让焦点保持在……",
+          "en": "Let’s remove the extra props and keep the focus on the silhouette.",
+          "zh": "我们移除多余的道具，让焦点保持在廓形上吧。",
+          "variants": [
+            "keep the focus on product details — 让焦点保持在产品细节上",
+            "keep the focus on the silhouette — 让焦点保持在廓形上"
+          ],
+          "note": "对比 highlight：highlight 突出某一点；keep the focus on 强调避免其他元素分散注意力。",
+          "id": "d06-7"
+        },
+        {
+          "type": "phrase",
+          "term": "make … more concise",
+          "meaning": "让……更简洁",
+          "en": "We can make the caption more concise without removing the key message.",
+          "zh": "我们可以在保留核心信息的同时，让配文更简洁。",
+          "variants": [
+            "make the caption more concise — 让配文更简洁",
+            "make the description more concise — 让描述更简洁"
+          ],
+          "note": "简洁不是机械缩短：先确定最重要的信息，再去掉重复与空泛的形容。",
+          "id": "d06-8"
+        }
+      ],
+      "reading": {
+        "en": "Here is a quick recap of our mock product campaign. We have agreed on a simple visual direction, but the copy still needs work. The first draft describes the collection as beautiful and unique without explaining why. I suggest we replace those words with specific details about fit and fabric. That would make the message clearer and help it appeal to customers who value comfort. The tone should feel welcoming rather than formal. For the visuals, let’s keep the focus on the silhouette and use one close-up to show texture. We can make the caption more concise by removing repeated ideas. Once the team has checked the product details, we can send the revision for approval. Before we finish, could someone summarise the main message in one sentence?",
+        "zh": "简单回顾一下我们的模拟产品营销活动。我们已就简洁的视觉方向达成一致，但文案还需调整。初稿说这个系列漂亮、独特，却没有解释原因。我建议把这些词替换为版型和面料的具体细节。这样信息更清楚，也更能吸引重视舒适度的客户。语气应该亲切，而不是正式。视觉上，让焦点保持在廓形上，再用一个特写展示质感。配文可以去掉重复的想法，写得更简洁。团队核实产品细节后，就可以将修改稿送审。结束前，有人可以用一句话概括核心信息吗？"
+      },
+      "review": "60分钟复习：10分钟不看释义回忆collection/campaign、fit/silhouette、message/tone三组区别；10分钟听本课例句并跟读；15分钟重读自己之前的产品描述，把beautiful、nice、unique等泛泛表述改为具体特点；15分钟用90秒口头汇报“已确定什么—还要改什么—下一步做什么”；最后10分钟写80–100词会后总结，并从词组库收藏3条下周想继续使用的表达。今天的成果是一段修改前后的文案和一份工作总结，没有填空题。"
     }
   ]
 }
