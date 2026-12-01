@@ -199,3 +199,26 @@ h2 span { font-family: Arial, "PingFang SC", sans-serif; font-size: 13px; font-w
 .cover-image-prompts strong{position:relative;z-index:1;color:#fff;font-size:30px;text-shadow:0 2px 10px #000a}
 .cover-image-prompts .cover-topline{z-index:2}
 .cover-image-prompts .cover-bottomline{z-index:2;background:#11191c}
+
+/* Translation workspace entry */
+.learn-nav .learn-tools-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 7px 16px;
+  border: 1px solid #202020;
+  border-radius: 999px;
+  background: #f0ebe0;
+  color: #202020;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.learn-nav .learn-tools-link:hover { background: #e8eee3; color: #315530; }
+.learn-nav .learn-tools-link:focus-visible { outline: 2px solid #507c4f; outline-offset: 4px; }
+@media (max-width: 640px) {
+  .learn-header { flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; }
+  .learn-nav { width: 100%; justify-content: flex-end; gap: 16px; }
+  .learn-nav .learn-tools-link { min-height: 34px; padding: 6px 12px; }
+}
+
