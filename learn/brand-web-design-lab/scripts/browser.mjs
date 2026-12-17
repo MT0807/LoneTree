@@ -38,8 +38,53 @@ try {
       assert.ok(overflow<=1, route+' overflow '+overflow+'px at '+width);
     }
   }
+  // Each theory entry must render its own usable preview at all supported widths.
+  const chapters=['visual','type','art','ui','motion','interaction','creative','narrative'];
+  for (const width of widths) {
+    await page.setViewportSize({width,height:900});
+    let previews=0;
+    for (const chapter of chapters) {
+      await goto('learn/'+chapter);
+      const demos=page.locator('[data-topic-demo]');
+      previews+=await demos.count();
+      for (const demo of await demos.all()) {
+        assert.ok(await demo.locator('.stage, .story-preview').count()>0);
+        assert.ok(await demo.locator('button, input, select, details, a').count()>0);
+      }
+      assert.equal(await page.locator('.topic .code-box').count(),0);
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)<=1);
+    }
+    assert.equal(previews,45);
+  }
+  await goto('learn/visual');
+  await page.locator('#term-5 [name=layout]').selectOption('2');
+  assert.equal(await page.locator('#term-5 .design-board').getAttribute('data-layout'),'2');
+  await goto('learn/ui');
+  await page.locator('#term-21 [data-next]').click();
+  assert.equal(await page.locator('#term-21 [data-page="1"]').getAttribute('aria-pressed'),'true');
+  await page.locator('#term-23 button').click();
+  assert.equal(await page.locator('#term-23 button').getAttribute('aria-pressed'),'true');
+  await goto('learn/motion');
+  await page.locator('#term-32 [name=effect]').selectOption('frames');
+  await page.locator('#term-32 [data-play]').click();
+  await page.waitForFunction(()=>document.querySelector('#term-32 .sequence-sample output').value!=='0%');
+  await page.locator('#term-32 [data-pause]').click();
+  await goto('learn/creative');
+  await page.locator('#term-42 input').fill('新的品牌标题');
+  await page.locator('#term-42 button').click();
+  assert.equal(await page.locator('#term-42 h4').innerText(),'新的品牌标题');
+  await page.locator('#term-41 [data-step="4"]').click();
+  assert.equal(await page.locator('#term-41 [data-enable]').count(),1);
+  await goto('learn/narrative');
+  await page.locator('#term-45 [data-step="7"]').click();
+  assert.equal(await page.locator('#term-45 input[type=checkbox]').count(),5);
+  await goto('home');
   await page.locator('.language').click();
   assert.equal(await page.locator('html').getAttribute('lang'),'en');
+  for (const chapter of chapters) {
+    await goto('learn/'+chapter);
+    assert.ok(await page.locator('[data-topic-demo]').count()>0);
+  }
   await goto('learn/visual');
   assert.match(await page.locator('h1').innerText(),/Visual Design/);
   await page.locator('[data-complete]').click();

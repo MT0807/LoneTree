@@ -1,3 +1,4 @@
+import {mountTopicDemo} from './topic-demos.js';
 import {chapters, introduction, pathway, topics} from './course.js';
 import {brands, caseFields, resources} from './library.js';
 import {experiments, mountExperiment} from './experiments.js';
@@ -67,7 +68,7 @@ function attachExperiments() {
   }
 }
 function topicMarkup(topic) {
-  return '<section class="topic" id="'+topic.id+'"><h3>'+t(topic.zh,topic.en)+'</h3><p class="term-alt">'+t(topic.en,topic.zh)+'</p><p>'+pair(topic.principle)+'</p><p><strong>'+t('应用','Application')+'</strong> · '+pair(topic.application)+'</p><details><summary>'+t('代码示例','Code example')+'</summary>'+blockCode(topic.code,copyLabel())+'</details></section>';
+  return '<section class="topic" id="'+topic.id+'"><h3>'+t(topic.zh,topic.en)+'</h3><p class="term-alt">'+t(topic.en,topic.zh)+'</p><p>'+pair(topic.principle)+'</p><p><strong>'+t('应用','Application')+'</strong> · '+pair(topic.application)+'</p><div class="topic-demo" data-topic-demo="'+topic.id+'" aria-label="'+t(topic.zh+'效果演示',topic.en+' demonstration')+'"></div></section>';
 }
 function learn(id) {
   const current=chapters.find(ch=>ch[0]===id);
@@ -82,6 +83,12 @@ function learn(id) {
   const cases=id==='art'?'<section class="topic"><h3>'+t('三种虚构品牌','Three fictional brands')+'</h3>'+brands.map(b=>'<p><strong>'+b[0]+' / '+t(b[8],b[1])+'</strong><br>'+t(b[2],b[3])+'</p>').join('')+'</section>':'';
   main.innerHTML='<div class="shell lesson"><aside class="lesson-toc"><details open><summary>'+t('课程目录','Chapters')+'</summary>'+list+'</details></aside><article>'+pageTitle(order(index)+' / '+t(en,zh),t(zh,en),t(pZh,pEn))+'<nav class="in-page" aria-label="'+t('本章导航','On this page')+'"><a href="#learn/'+id+'/theory">'+t('设计原理','Principles')+'</a><a href="#learn/'+id+'/practice">'+t('交互实验','Experiments')+'</a><a href="#learn/'+id+'/assignment">'+t('练习','Assignment')+'</a></nav><div id="theory">'+topics.filter(topic=>topic.chapter===id).map(topicMarkup).join('')+cases+'</div><section class="lesson-experiments" id="practice"><h2>'+t('交互实验','Experiments')+'</h2>'+fx.map((item,i)=>i===0?experimentPanel(item):'<details class="experiment-disclosure"><summary>'+t(item[3],item[4])+'</summary>'+experimentPanel(item)+'</details>').join('')+'</section><section class="assignment" id="assignment"><p class="eyebrow">'+t('章节练习','CHAPTER ASSIGNMENT')+'</p><h2>'+t('动手做一次','Put it into practice')+'</h2><p>'+t(eZh,eEn)+'</p><button class="solid" data-complete="'+id+'" aria-pressed="'+completed.includes(id)+'">'+(completed.includes(id)?t('已完成 · 取消标记','Completed · undo'):t('标记为完成','Mark complete'))+'</button><p role="status" class="storage-status"></p></section><nav class="lesson-next" aria-label="'+t('相邻章节','Adjacent chapters')+'">'+(index>0?'<a href="#learn/'+chapters[index-1][0]+'">← '+t('上一章','Previous chapter')+'</a>':'')+(index<7?'<a href="#learn/'+chapters[index+1][0]+'">'+t('下一章','Next chapter')+' →</a>':'<a href="#progress">'+t('查看进度','View progress')+' →</a>')+'</nav></article></div>';
   if (matchMedia('(max-width: 760px)').matches) /** @type {HTMLDetailsElement} */ (main.querySelector('.lesson-toc details')).open=false;
+  for (const element of main.querySelectorAll('[data-topic-demo]')) {
+    const root=/** @type {HTMLElement} */ (element);
+    const topic=topics.find(item=>item.id===root.dataset.topicDemo);
+    const dispose=mountTopicDemo(root,topic,t);
+    if (dispose) cleanup.push(dispose);
+  }
   attachExperiments();
 }
 function lab(id) {
