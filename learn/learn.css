@@ -228,3 +228,15 @@ h2 span { font-family: Arial, "PingFang SC", sans-serif; font-size: 13px; font-w
 .cover-web-design-lab .cover-bottomline { background: #fff; right: 0; left: 0; bottom: 0; padding: 9px 12px; border-top: 1px solid #dedede; font-size: 8px; }
 .cover-web-design-lab:hover, .cover-web-design-lab:focus-visible { transform: translateY(-5px); box-shadow: 7px 12px 16px #00000029, -3px 0 0 #00000013; }
 @media (prefers-reduced-motion: reduce) { .cover-web-design-lab { transition: none; } }
+
+/* Digital garment, book 04 */
+.cover-transfer { background:#f5f6f2; color:#111; transition:transform 180ms ease,box-shadow 180ms ease; }
+.cover-transfer strong {top:30px;line-height:.9;font:700 27px/.9 Arial,sans-serif;letter-spacing:-.075em;}
+.cover-transfer strong em {color:#083ab9;font-style:normal;}
+.cover-transfer img {position:absolute;width:90%;height:auto;inset:29% auto auto 7%;mix-blend-mode:multiply;transform:rotate(8deg);}
+.cover-transfer .cover-bottomline {bottom:0;left:0;right:0;padding:10px 14px;background:#103cb4;color:white;font-size:9px;}
+.cover-transfer:hover,.cover-transfer:focus-visible{transform:translateY(-5px);box-shadow:7px 12px 16px #00000029,-3px 0 0 #00000013;}
+#clo3d .scroll-arrow:disabled{opacity:.32;}
+@media(min-width:960px){#clo3d .scroll-arrow{display:none;}}
+@media(max-width:700px){.cover-transfer strong{font-size:23px;top:27px;}.cover-transfer img{top:30%;}}
+@media(prefers-reduced-motion:reduce){.cover-transfer{transition:none;}}
