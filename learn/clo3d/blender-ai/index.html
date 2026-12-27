@@ -6,8 +6,8 @@
 <meta name="description" content="一件蓝花衬衫，从纸样、UV、印花与材质，到跨软件导出、AI 建模与影像。可操作的数字服装课堂。">
 <meta name="theme-color" content="#f7f7f3">
 <link rel="icon" href="../../../assets/paperclip-favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="book.css">
-<script defer src="catalog.js"></script><script defer src="weave.js"></script><script defer src="book.js"></script>
+<link rel="stylesheet" href="book.css?v=photos">
+<script defer src="catalog.js"></script><script defer src="weave.js"></script><script defer src="book.js?v=photos"></script>
 </head>
 <body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
@@ -24,6 +24,11 @@
 </header>
 <dialog id="toc" aria-label="课程目录"><div class="tocTop"><span class="mono">LONETREE　/　CLO3D 04</span><button id="close" aria-label="关闭目录">×</button></div>
 <nav aria-label="章节"></nav><a href="blue-flower-lab.zip" download class="textlink">下载 Blender 练习包 ↓</a></dialog>
+<dialog id="photoZoom" aria-labelledby="photoCaption">
+ <div class="zoomTop"><span id="photoCaption" aria-live="polite"></span><button type="button" aria-label="关闭大图" autofocus>×</button></div>
+ <img alt="">
+ <div class="zoomNav"><button type="button" aria-label="上一张图">←</button><span class="mono"></span><button type="button" aria-label="下一张图">→</button></div>
+</dialog>
 <main>
 <section id="cover" data-name="封面" class="cover wrap">
  <div class="cover-copy">
@@ -65,6 +70,16 @@
    <article><span class="kicker">01.3　/　BLENDER</span><h2>再决定怎么拍。</h2><p>把做好的网格放进 Blender，给表面接上材质，布置灯光和相机。渲染会计算镜头里每个像素的颜色，最终得到静帧或连续画面。</p><p>想让领子更宽，回 CLO 改纸样。想让领尖的阴影更长，先在 Blender 移动光源。这是本课分配给两个软件的工作。</p></article>
   </div>
  </div>
+ <div class="plate" id="shirt-archive">
+  <span class="kicker">FIG. 02　/　CLO 课堂回放</span>
+  <h3>还记得这件衬衫吗？</h3>
+  <div class="filmstrip">
+   <figure><button type="button" class="enlarge" aria-label="放大查看模拟前，人台两侧的裁片和右边的二维纸样"><img src="../shirt-lesson/assets/10-sew-and-simulate.jpg" alt="模拟前，人台两侧的裁片和右边的二维纸样" width="1200" height="712" loading="lazy" decoding="async"></button><figcaption><b class="mono">10</b>哪两条边会缝在一起？</figcaption></figure>
+   <figure><button type="button" class="enlarge" aria-label="放大查看衣领与右侧高亮的领片纸样"><img src="../shirt-lesson/assets/51-prepare-render.jpg" alt="衣领与右侧高亮的领片纸样" width="1400" height="876" loading="lazy" decoding="async"></button><figcaption><b class="mono">51</b>在右边找出这片衣领。</figcaption></figure>
+   <figure><button type="button" class="enlarge" aria-label="放大查看蓝色背景下渲染完成的金色衬衫"><img src="../shirt-lesson/assets/54-save-render.jpg" alt="蓝色背景下渲染完成的金色衬衫" width="1400" height="832" loading="lazy" decoding="async"></button><figcaption><b class="mono">54</b>从阴影判断光从哪边来。</figcaption></figure>
+  </div>
+  <div class="pins"><span class="mono">PINTEREST</span><a href="https://www.pinterest.com/pin/646970302762267905/" target="_blank" rel="noopener noreferrer">经典男衬衫与纸样 ↗</a><a href="https://www.pinterest.com/pin/318559373655418734/" target="_blank" rel="noopener noreferrer">泡泡袖与袖片 ↗</a></div>
+ </div>
 </section>
 <section id="uv" data-name="UV 与印花" class="chapter wrap">
  <div class="chapterline"><span>02 <i>/</i> UV 与印花</span><span>TEXTURE COORDINATES</span></div>
@@ -81,6 +96,16 @@
  </div>
  <div class="columns"><article><h3>从纸样理解 UV 展开</h3><p>想象沿着侧缝剪开一件立体的衣服，把表面铺到一张图片里。每块连在一起的区域叫 <b>UV 岛</b>。纸样关乎裁剪尺寸，UV 岛可以在图片里移动和旋转，衣服本身依然合身。</p><p>这次只让蓝花出现在前片。若前后片 UV 岛重叠，它们就会读到同一组像素，后背也会多出一朵花。换上方格图，检查正方形有没有被拉成长条。实验中移动的是图案，若改为移动 UV 岛，图案在衣服上会往相反方向走。</p></article>
  <article><h3>在 Blender 里怎么展开？</h3><p>先检查导入的 UV。切到 <b>UV Editing</b>，选中衣服，按 Tab 进编辑模式，再按 A 全选。如果图案位置正确，就保留这套 UV。</p><p>没有 UV 时，选边，用 <b>Mark Seam</b> 标记剪口。全选面，按 U 选择 Unwrap，再在 UV 编辑器里用 Pack Islands 排开并留间距。重排后，旧贴图也要相应调整或重烘焙。</p></article></div>
+ <div class="plate pair" id="checker">
+  <figure><button type="button" class="enlarge" aria-label="放大查看Blender 彩色 UV 测试格随布面褶皱起伏"><img src="grid.webp" alt="Blender 彩色 UV 测试格随布面褶皱起伏" width="820" height="820" loading="lazy" decoding="async"></button></figure>
+  <div>
+   <span class="kicker">FIG. 03　/　BLENDER · UV GRID</span>
+   <h3>格子变窄了，UV 一定有问题吗？</h3>
+   <p>沿着 H 这一排看过去，布面转向侧面时，格子在镜头里也会变窄。试着把视角转到正对那块布的位置，再和旁边的格子比较。</p>
+   <p>如果正对着看仍然明显拉长，就在 UV 编辑器里检查对应区域。格子里的字母和数字能帮你找到它。</p>
+   <div class="pins"><span class="mono">PINTEREST</span><a href="https://www.pinterest.com/pin/24558760464213059/" target="_blank" rel="noopener noreferrer">Blender Studio · 在角色身上找 UV 岛 ↗</a></div>
+  </div>
+ </div>
  <div class="how"><h3>在 CLO 里印一朵花</h3><div><ol>
   <li><b>准备图案。</b>下载透明底蓝花 PNG。在二维窗口选 Graphic (2D Pattern)，打开图片，点击穿着者左前片，先把图案宽度设成 12 cm。</li>
   <li><b>决定印几次。</b>用 Transform Graphic 调整位置、方向和尺寸。胸花只放一次，满版小花可用 Tile 重复。侧缝两边各看一遍，确认花瓣没有错开。</li>
@@ -90,6 +115,15 @@
 <section id="maps" class="chapter wrap" data-name="贴图与法线">
  <div class="chapterline"><span>03 <i>/</i> 贴图与法线</span><span>LIGHT &amp; MATERIAL</span></div>
  <div class="intro"><h2>看得见，摸得到吗？</h2><p>贴图是给材质读取的数据图。颜色图告诉软件花瓣是蓝色，粗糙度图控制反光有多集中，法线贴图让细小的经纬线在光下显出凹凸。试着把光从左移到右，再看布的轮廓有没有变化。</p></div>
+ <div class="plate" id="stitches">
+  <span class="kicker">FIG. 04　/　面料特写 · AI 示意图</span>
+  <h3>隔着屏幕猜一猜，哪朵花摸起来会凸起？</h3>
+  <button type="button" class="enlarge" aria-label="放大查看同一朵蓝花的两种工艺，左侧布纹连续，右侧花瓣有细密的线迹和投影"><img src="stitches.webp" alt="同一朵蓝花的两种工艺，左侧布纹连续，右侧花瓣有细密的线迹和投影" width="1774" height="887" loading="lazy" decoding="async"></button>
+  <div class="clueRow">
+   <details><summary>看看光线给了哪些提示</summary><p>右边是刺绣。先看花瓣边缘落在布上的细影，再看丝线顺着针脚方向反光。左边是印花，布纹一直延伸到花瓣里。回到三维软件，法线贴图可以模拟线迹的明暗，想让花瓣从侧面也凸出来，还需要真实的起伏。</p></details>
+   <div class="pins"><span class="mono">PINTEREST</span><a href="https://www.pinterest.com/pin/498773727456244505/" target="_blank" rel="noopener noreferrer">显微镜下的棉布 ↗</a></div>
+  </div>
+ </div>
  <div class="swatch lab">
   <div class="labhead"><span>实验 02　/　给布料打光</span><button class="reset" id="mapreset">↺ 复位</button></div>
   <div class="swgrid">
@@ -123,11 +157,40 @@
  <div class="chapterline"><span>04 <i>/</i> 导出与文件格式</span><span>FILE EXCHANGE</span></div>
  <div class="intro"><h2>该带走哪一份？</h2><p>先说清下一位使用者要做什么。版师需要纸样，渲染师需要表面和材质，动画师还要知道每一帧的布怎么动。选一个任务，看对应文件能保留什么。</p></div>
  <div class="files lab"><div id="fileBtns" class="choices"></div><article id="fileCard" aria-live="polite"></article></div>
+ <div class="plate" id="diagnose">
+  <span class="kicker">FIG. 05　/　BLENDER · 同一块布，三次渲染</span>
+  <h3>换了电脑，哪张图最像贴图文件丢了？</h3>
+  <div id="fabricChoices" class="filmstrip" role="group" aria-label="选一块布，查看排查方法">
+   <button type="button" aria-pressed="false"><img src="plain.webp" width="820" height="820" loading="lazy" alt="只看见白色褶皱"><span>A</span></button>
+   <button type="button" aria-pressed="false"><img src="missing.webp" width="820" height="820" loading="lazy" alt="整块布变成亮粉色"><span>B</span></button>
+   <button type="button" aria-pressed="false"><img src="swatch.webp" width="820" height="820" loading="lazy" alt="蓝花与竖条纹随布面起伏"><span>C</span></button>
+  </div>
+  <p id="diagnosis" aria-live="polite">选一张图，看看在 Blender 里应该先查哪里。</p>
+ </div>
  <div class="how"><h3>实操一遍<br><em>CLO → Blender</em></h3><div><p>目标是拍一张静态衬衫照。准备好 CLO 原工程和一个空文件夹，一边操作一边打勾。在完成最后一步前，先保留原工程。</p><div id="steps"></div><div class="labhead"><span id="stepCount" aria-live="polite"></span><button class="reset" id="stepclear">↺ 清除勾选</button></div></div></div>
 </section>
 <section id="bridge" data-name="AI 建模、API 与 MCP" class="chapter wrap">
  <div class="chapterline"><span>05 <i>/</i> AI 怎样参与建模</span><span>API &amp; MCP</span></div>
  <div class="intro"><h2>给衬衫换一颗扣子。</h2><p>如果想试一颗花形纽扣，可以把正面和侧面的参考图交给生成模型，先得到一个立体草稿。接着在 Blender 里检查厚度、穿线孔和比例。模型能猜出照片没拍到的背面，但猜测需要你验证。</p></div>
+ <div class="plate pair" id="button-study">
+  <figure>
+   <div class="split">
+    <img src="button-finish.webp" alt="钴蓝色五瓣树脂质感纽扣，橙色花心有两个穿线孔" width="1024" height="1024" loading="lazy">
+    <img src="button-mesh.webp" alt="同一颗纽扣的网格沿两处穿线孔向内延伸" width="1024" height="1024" loading="lazy">
+    <span class="splitLine" aria-hidden="true"></span>
+    <input id="splitSlider" type="range" min="0" max="100" value="46" aria-label="左右拖动，比较纽扣网格和上色后的成品">
+   </div>
+   <figcaption class="mono"><span>网格　/　MESH</span><span>树脂质感　/　FINISH</span></figcaption>
+  </figure>
+  <div>
+   <span class="kicker">FIG. 06　/　BLENDER · Ø 18 MM</span>
+   <h3>这颗花心能穿过一根线吗？</h3>
+   <p>左右拖动分界线，盯住橙色花心。你能看见网格沿着孔口向里转，但仅凭这个角度，还看不到孔的另一头。</p>
+   <p>打开模型，转到背面，再从侧面看一眼。试着找出能证明两个孔都贯通的角度。</p>
+   <a href="flower-button.blend" download="flower-button.blend" class="textlink">下载蓝花纽扣模型 · Blender ↓</a>
+   <div class="pins"><span class="mono">PINTEREST</span><a href="https://www.pinterest.com/pin/405605510195876861/" target="_blank" rel="noopener noreferrer">彩绘陶瓷扣 ↗</a><a href="https://www.pinterest.com/pin/256142297536800518/" target="_blank" rel="noopener noreferrer">透明反雕雏菊扣 ↗</a></div>
+  </div>
+ </div>
  <div class="process lab"><div class="labhead"><span>实验 03　/　同一个任务的三条路径</span><span class="mono">本地演示 · 不联网生成</span></div>
   <div class="seg" id="routeBtns"><button data-route="web" aria-pressed="true">网页操作</button><button data-route="api" aria-pressed="false">API</button><button data-route="mcp" aria-pressed="false">MCP</button></div>
   <div class="routeViz" id="routeViz"></div>
@@ -140,7 +203,13 @@
  <div class="chapterline"><span>06 <i>/</i> 模型和使用入口</span><span>MODEL DIRECTORY</span></div>
  <div class="intro"><h2>下一步想做什么？</h2><p>模型负责生成，平台提供操作界面。同一个平台可以放好几个模型。下面按任务列出课堂示例，点平台名去实际操作。部分功能需要登录或消耗点数，模型版本和可用地区以平台显示为准。</p></div>
  <div id="directory"></div>
- <div class="prompt"><span class="mono">STUDIO BRIEF　/　图生视频</span><p id="promptText">以蓝花衬衫正面图为首帧。固定机位，白色摄影棚，左上方柔光。一阵很轻的风从画面右侧吹来，衣摆缓慢抬起，随后自然落下。保持门襟、纽扣数量、条纹方向和蓝花在胸前的位置不变。</p><button class="textlink" id="copy">复制提示词 ↗</button></div>
+ <div class="plate" id="first-frame">
+  <span class="kicker">FIG. 07　/　图生视频 · AI 概念首帧</span>
+  <h3>如果风只有一秒，画面里什么会先动？</h3>
+  <button type="button" class="enlarge" aria-label="放大查看海边露台上穿蓝花条纹衬衫的模特，左侧白布迎风扬起"><img src="editorial.webp" alt="海边露台上穿蓝花条纹衬衫的模特，左侧白布迎风扬起" width="1672" height="941" loading="lazy" decoding="async"></button>
+  <div class="sceneCaption"><p>先选一个会动的细节，再选一个一定要保持不变的细节。</p><a href="editorial.webp" download="blue-flower.webp" class="textlink">下载首帧图 ↓</a></div>
+ </div>
+ <div class="prompt"><span class="mono">STUDIO BRIEF　/　图生视频</span><p id="promptText">以海边露台上的蓝花衬衫照为首帧。固定机位，模特站在原地，视线不变。一阵短促的海风吹起画面左侧的白布，发梢和衣摆轻轻摆动，随后自然落下。保持门襟、纽扣数量、条纹方向和蓝花在胸前的位置不变。</p><button class="textlink" id="copy">复制提示词 ↗</button></div>
  <p class="watch">挑出开头、中间、结尾三帧，数一次纽扣，再沿着条纹看一遍。若花离开门襟的距离突然改变，先检查生成结果是否漂移。需要精确验证版型和布料运动时，回到三维模拟或实拍。</p>
 </section>
 <section id="review" data-name="课堂自测与练习" class="chapter wrap">

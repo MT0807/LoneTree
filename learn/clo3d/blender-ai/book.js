@@ -274,6 +274,50 @@ function showQuiz(){
 }
 $('#qreset').onclick=()=>{q=score=0;showQuiz()};
 showQuiz();
+// Keep the large view local, so it also works with the downloadable book.
+const zoom=$('#photoZoom'),zoomNav=$('.zoomNav');
+let slides=[], slide=0;
+function showPhoto(i){
+  slide=(i+slides.length)%slides.length;
+  const img=slides[slide], large=zoom.querySelector('img');
+  large.src=img.src;
+  large.alt=img.alt;
+  $('#photoCaption').textContent=img.alt;
+  zoomNav.hidden=slides.length===1;
+  zoomNav.querySelector('span').textContent=number(slide+1)+' / '+number(slides.length);
+}
+$$('.enlarge').forEach(b=>b.onclick=()=>{
+  slides=Array.from(b.closest('.plate').querySelectorAll('.enlarge img'));
+  showPhoto(slides.indexOf(b.querySelector('img')));
+  zoom.showModal();
+});
+zoom.querySelector('.zoomTop button').onclick=()=>zoom.close();
+zoom.onclick=e=>{if(e.target===zoom || e.target.tagName==='IMG')zoom.close()};
+zoom.onkeydown=e=>{
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+    e.preventDefault();
+    showPhoto(slide+(e.key==='ArrowLeft'?-1:1));
+  }
+};
+zoomNav.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>showPhoto(slide+(i?1:-1)));
+zoom.onclose=()=>{zoom.querySelector('img').removeAttribute('src');slides=[]};
+const diagnoses=[
+  '<b>A　白布。</b>这张图里，颜色贴图没有接到 Base Color。先确认正在用材质预览或渲染视图，再沿着节点连线找一遍。',
+  '<b>B　亮粉色，找对了。</b>这里的节点还在，但图片文件没有跟着工程一起搬家。用 File → External Data → Find Missing Files 指向贴图文件夹，再渲染一次。',
+  '<b>C　蓝花还在。</b>这次颜色贴图读取成功了。仔细看花瓣的位置和竖条纹的方向，再和原图比一比，检查 UV 有没有错位。'
+];
+onSelect('#fabricChoices',b=>{
+  $('#diagnosis').innerHTML=diagnoses[$$('#fabricChoices button').indexOf(b)];
+  refresh();
+});
+const split=$('#splitSlider');
+function compareButton(){
+  split.parentElement.style.setProperty('--divide',split.value+'%');
+  split.setAttribute('aria-valuetext','网格 '+split.value+'%，成品 '+(100-split.value)+'%');
+}
+split.oninput=compareButton;
+compareButton();
+$('.clueRow details').ontoggle=refresh;
 if('IntersectionObserver' in window && !reduced.matches){
   const observer=new IntersectionObserver(entries=>{for(const entry of entries)entry.target.classList.toggle('in',entry.isIntersecting)}, {rootMargin:'0px 0px -3% 0px'});
   $$('.intro,.columns article,.how,.model,.prompt,.lab,.chapterline').forEach(el=>{el.classList.add('reveal');observer.observe(el)});
