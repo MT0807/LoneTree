@@ -1,13 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
      width="720" height="612" viewBox="0 0 720 612" role="img" aria-labelledby="title desc">
-  <title id="title">通过 MCP 发现并调用建模工具</title>
-  <desc id="desc">AI 应用向MCP 服务器请求工具清单。MCP 服务器向AI 应用列出工具和所需参数。AI 应用向MCP 服务器确认后调用建模工具。MCP 服务器向AI 应用返回任务编号或结果。</desc>
+  <title id="title">MCP 是 AI 助手连接软件工具的标准插口</title>
+  <desc id="desc">AI 助手连接并获授权后，可以分别通过 Tripo 做立体建模、Lovart 替换背景或 TapNow 生成视频。三种工具可按任务选择。</desc>
   <defs>
     <style>
       text {fill:#182c46;text-anchor:middle;font:500 29px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
       .agent {font-size:31px;font-weight:600}
       .plate {font:bold 67px "Helvetica Neue",Arial,sans-serif;letter-spacing:-2px;fill:#103fbb}
-      .num {font:600 21px "SFMono-Regular",Consolas,monospace;fill:white}
+      .label {font-weight:600;fill:#103fbb;text-anchor:start}
+      .value {text-anchor:start}
+      .cable {stroke:#103fbb;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
       .ink {stroke:#19335d;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
     </style>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
@@ -29,7 +31,7 @@
   <path fill="#f2f3ed" d="M0 0h720v612H0z"/>
   <path fill="url(#grid)" d="M0 0h720v612H0z"/>
   <path d="M16 24h16m-8-8v16m664-8h16m-8-8v16M16 588h16m-8-8v16" fill="none" stroke="#526889" stroke-width="2"/>
-  <text class="plate" x="360" y="139">MCP</text>
+  <text class="plate" x="360" y="115">MCP</text>
   <!-- Chat bubble with the user's reference, and an illustrated tool rack. -->
   <g class="ink">
     <path d="M72 45h122q20 0 20 20v62q0 20-20 20h-74l-40 32v-32h-8q-20 0-20-20V65q0-20 20-20Z" fill="#a0b9df" transform="translate(7 7)"/>
@@ -46,43 +48,36 @@
     <path d="M550 100h79m-79 14h48" stroke="#f5faff" stroke-width="5"/>
     <path d="M621 112l11 64 14-18 15 22 12-9-16-21 21-7Z" fill="#ff742f"/>
   </g>
-  <text class="agent" x="134" y="238">AI 应用</text>
-  <text class="agent" x="586" y="238">MCP 服务器</text>
-  <path d="M134 258v300M586 258v300" stroke="#657e9d" stroke-width="2.2" stroke-dasharray="6 7"/>
-  <g>
-    <text x="360" y="287">请求工具清单</text>
-    <g stroke="#1246bd" stroke-linejoin="round" stroke-linecap="round" fill="none">
-      <path d="M134 306H586" stroke-width="3.2"/>
-      <path d="M573 297l13 9 -13 9" stroke-width="4"/>
-    </g>
-    <circle cx="134" cy="306" r="17" fill="#1246bd"/>
-    <text x="134" y="313" class="num">1</text>
+  <path d="M254 147h70m73 0h69" class="cable"/>
+  <g class="ink">
+   <path d="M322 129h16q14 0 14 14v8q0 14-14 14h-16Z" fill="#ff7a32"/>
+   <path d="M352 140h16m-16 14h16" stroke-width="5"/>
+   <path d="M380 128h19v38h-19q-5 0-5-6v-26q0-6 5-6Z" fill="#1646bf"/>
   </g>
-  <g>
-    <text x="360" y="371">列出工具和所需参数</text>
-    <g stroke="#bf430c" stroke-linejoin="round" stroke-linecap="round" fill="none">
-      <path d="M586 390H134" stroke-width="3.2"/>
-      <path d="M147 381l-13 9 13 9" stroke-width="4"/>
-    </g>
-    <circle cx="586" cy="390" r="17" fill="#bf430c"/>
-    <text x="586" y="397" class="num">2</text>
+  <text class="agent" x="134" y="234">AI 助手</text>
+  <text class="agent" x="586" y="234">软件工具</text>
+  <g fill="none" class="cable" stroke-width="4">
+    <path d="M360 195v108M133 357v-24q0-30 29-30h397q28 0 28 30v24M360 303v54"/>
   </g>
-  <g>
-    <text x="360" y="455">确认后调用建模工具</text>
-    <g stroke="#1246bd" stroke-linejoin="round" stroke-linecap="round" fill="none">
-      <path d="M134 474H586" stroke-width="3.2"/>
-      <path d="M573 465l13 9 -13 9" stroke-width="4"/>
-    </g>
-    <circle cx="134" cy="474" r="17" fill="#1246bd"/>
-    <text x="134" y="481" class="num">3</text>
+  <g class="ink">
+    <rect x="275" y="249" width="170" height="54" rx="27" fill="white"/>
+    <rect x="59" y="357" width="148" height="100" rx="13" fill="url(#rim)"/>
+    <rect x="286" y="357" width="148" height="100" rx="13" fill="url(#rim)"/>
+    <rect x="513" y="357" width="148" height="100" rx="13" fill="url(#rim)"/>
+    <path d="M133 357h0m227 0h0m227 0h0" stroke-width="14" stroke="#fb6621"/>
+    <use xlink:href="#flower" fill="#06256f" stroke="none" transform="translate(133 415) scale(1.03 .72) rotate(-12)"/>
+    <use xlink:href="#button" stroke="none" transform="translate(133 407) scale(1.03 .72) rotate(-12)"/>
+    <rect x="310" y="377" width="100" height="60" rx="6" fill="#f8fafb"/>
+    <circle cx="383" cy="394" r="9" fill="#ff6e28" stroke="none"/>
+    <path d="M312 425l31-28 29 25 17-13 19 17v9h-96Z" fill="#144ac2" stroke="none"/>
+    <rect x="537" y="377" width="100" height="60" rx="7" fill="url(#blue)"/>
+    <path d="M577 390l27 17-27 17Z" fill="#fff" stroke="white"/>
+    <path d="M545 387v39m84-39v39" fill="none" stroke="#c9dbff" stroke-width="5" stroke-dasharray="3 8"/>
   </g>
+  <text x="360" y="286" style="font-size:26px;font-weight:600">连接授权</text>
   <g>
-    <text x="360" y="539">返回任务编号或结果</text>
-    <g stroke="#bf430c" stroke-linejoin="round" stroke-linecap="round" fill="none">
-      <path d="M586 558H134" stroke-width="3.2"/>
-      <path d="M147 549l-13 9 13 9" stroke-width="4"/>
-    </g>
-    <circle cx="586" cy="558" r="17" fill="#bf430c"/>
-    <text x="586" y="565" class="num">4</text>
+    <text class="agent" x="133" y="504">Tripo</text><text x="133" y="547">做纽扣</text>
+    <text class="agent" x="360" y="504">Lovart</text><text x="360" y="547">换背景</text>
+    <text class="agent" x="587" y="504">TapNow</text><text x="587" y="547">生成视频</text>
   </g>
 </svg>

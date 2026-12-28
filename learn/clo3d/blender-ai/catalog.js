@@ -210,6 +210,38 @@ const catalog = {
       "url": "https://docs.meshy.ai/en/api/image-to-3d"
     },
     {
+      "title": "Tripo 中国站 · 模型、输入与接口地址",
+      "url": "https://developers.tripo3d.com/zh/docs/generation-image-to-model/standard"
+    },
+    {
+      "title": "Tripo 中国站 · 创建 API Key 与身份认证",
+      "url": "https://developers.tripo3d.com/zh/docs/authentication"
+    },
+    {
+      "title": "Tripo 中国站 · 从提交到取回结果",
+      "url": "https://developers.tripo3d.com/zh/docs/quick-start"
+    },
+    {
+      "title": "OpenAI · API Key 的安全使用",
+      "url": "https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety"
+    },
+    {
+      "title": "Tripo Studio · 通过账号授权连接 MCP",
+      "url": "https://www.tripo3d.ai/help/mcp/getting-started-with-tripo-studio-mcp"
+    },
+    {
+      "title": "Lovart · ChatGPT 插件和 MCP 服务",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad1caa9f70c8191a877e4e776047d41?open_in_app="
+    },
+    {
+      "title": "TapNow · 连接其他 AI 助手",
+      "url": "https://docs.tapnow.ai/zh/docs/mcp/add-a-custom-connector"
+    },
+    {
+      "title": "TapNow · 可用工具与 Tapies",
+      "url": "https://docs.tapnow.ai/zh/docs/mcp/use-tapnow-in-other-agents"
+    },
+    {
       "title": "MCP · 模型上下文协议入门",
       "url": "https://modelcontextprotocol.io/docs/getting-started/intro"
     },

@@ -6,8 +6,8 @@
 <meta name="description" content="一件蓝花衬衫，从纸样、UV、印花与材质，到跨软件导出、AI 建模与影像。可操作的数字服装课堂。">
 <meta name="theme-color" content="#f7f7f3">
 <link rel="icon" href="../../../assets/paperclip-favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="book.css?v=routes2">
-<script defer src="catalog.js"></script><script defer src="weave.js"></script><script defer src="book.js?v=routes2"></script>
+<link rel="stylesheet" href="book.css?v=connect3">
+<script defer src="catalog.js?v=connect3"></script><script defer src="weave.js"></script><script defer src="book.js?v=connect3"></script>
 </head>
 <body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
@@ -169,9 +169,9 @@
  </div>
  <div class="how"><h3>实操一遍<br><em>CLO → Blender</em></h3><div><p>目标是拍一张静态衬衫照。准备好 CLO 原工程和一个空文件夹，一边操作一边打勾。在完成最后一步前，先保留原工程。</p><div id="steps"></div><div class="labhead"><span id="stepCount" aria-live="polite"></span><button class="reset" id="stepclear">↺ 清除勾选</button></div></div></div>
 </section>
-<section id="bridge" data-name="AI 建模、API 与 MCP" class="chapter wrap">
- <div class="chapterline"><span>05 <i>/</i> AI 怎样参与建模</span><span>API &amp; MCP</span></div>
- <div class="intro"><h2>给衬衫换一颗扣子。</h2><p>如果想试一颗花形纽扣，可以把正面和侧面的参考图交给生成模型，先得到一个立体草稿。接着在 Blender 里检查厚度、穿线孔和比例。模型能猜出照片没拍到的背面，但猜测需要你验证。</p></div>
+<section id="bridge" data-name="模型 API 与 MCP" class="chapter wrap">
+ <div class="chapterline"><span>05 <i>/</i> 用 API 接模型，用 MCP 连软件</span><span>API &amp; MCP</span></div>
+ <div class="intro"><h2>给衬衫换一颗扣子。</h2><p>你可以打开 Tripo 自己上传参考图，也可以在设计工具里点「生成 3D」，还可以在聊天框里说「请用 Tripo 做一颗蓝花纽扣」。后两种做法里，谁在调用模型？谁在操作软件？</p></div>
  <div class="plate pair" id="button-study">
   <figure>
    <div class="split">
@@ -191,24 +191,69 @@
    <div class="pins"><span class="mono">PINTEREST</span><a href="https://www.pinterest.com/pin/405605510195876861/" target="_blank" rel="noopener noreferrer">彩绘陶瓷扣 ↗</a><a href="https://www.pinterest.com/pin/256142297536800518/" target="_blank" rel="noopener noreferrer">透明反雕雏菊扣 ↗</a></div>
   </div>
  </div>
- <div class="process lab"><div class="labhead"><span>实验 03　/　同一个任务的三条路径</span><span class="mono">本地演示 · 不联网生成</span></div>
-  <div class="seg" id="routeBtns"><button data-route="web" aria-pressed="true">网页操作</button><button data-route="api" aria-pressed="false">API</button><button data-route="mcp" aria-pressed="false">MCP</button></div>
-  <div class="routeViz" id="routeViz"></div>
-  <div class="routeCaption"><div aria-live="polite" id="routeText"></div><button id="advance" class="roundNext">下一步 →</button></div>
- </div>
  <div class="columns plate" id="api-mcp">
   <article id="api">
-   <h3>API　应用程序编程接口</h3>
-   <button class="enlarge" type="button" aria-label="放大查看 API 建模请求和回复"><img src="api.svg" width="720" height="612" loading="lazy" decoding="async" alt="API 建模示例。程序提交纽扣参考图，建模服务返回编号 028。程序用编号查询，任务完成后收到下载链接。"></button>
-   <p><b>拿到 028，就能把纽扣放进 Blender 吗？</b>在这个例子里，028 是任务编号。程序用它查询这一次生成的进度，等服务返回下载链接，再取回模型文件。</p>
-   <p>API 约定了程序之间怎样发出请求、接收结果。它也能在本机工作。导入纽扣后，可以用 Blender 的 Python API 读取直径，再沿着门襟等距复制。</p>
+   <h3>模型 API　让程序调用模型</h3>
+   <button class="enlarge" type="button" aria-label="放大查看模型 API 的四个要素"><img src="api.svg?v=connect3" width="720" height="612" loading="lazy" decoding="async" alt="设计工具通过 API 调用模型。URL 指向服务，Model 选择模型，API Key 验证调用权限，Input 提供参考素材。"></button>
+   <p>假设你做了一个设计网站，想给它加一个「图片转 3D」按钮。点击后，网站后台按服务商规定的方式，把参考图交给指定模型，再取回结果。<b>这套程序之间收发信息的约定，就叫 API（应用程序编程接口）。</b></p>
+   <p>换成写文案，输入可以是一段文字，输出是商品介绍。换成图生视频，输入可以是首帧和动作描述，输出是视频。先想好要什么结果，再选支持这项任务的模型。</p>
   </article>
   <article id="mcp">
-   <h3>MCP　模型上下文协议</h3>
-   <button class="enlarge" type="button" aria-label="放大查看 MCP 工具发现和调用"><img src="mcp.svg" width="720" height="612" loading="lazy" decoding="async" alt="MCP 建模示例。AI 应用先获取工具清单和参数，经用户确认后调用建模工具，服务器返回任务编号或结果。"></button>
-   <p><b>AI 怎么知道自己能做这颗纽扣？</b>应用里的 MCP 客户端先向服务器查询工具清单。看到有图生 3D 工具和它需要的参数后，应用就能按你的授权调用它。</p>
-   <p>这两张图可以连起来看。MCP 服务器在第 3 步收到请求后，可以通过前面讲的建模 API 提交参考图。要让 AI 把纽扣排进当前场景，还得连接并授权能操作 Blender 的工具。</p>
+   <h3>MCP　让 AI 使用软件工具</h3>
+   <button class="enlarge" type="button" aria-label="放大查看 MCP 标准插口和三种软件"><img src="mcp.svg?v=connect3" width="720" height="612" loading="lazy" decoding="async" alt="AI 助手通过 MCP 连接获准使用的软件工具。例如用 Tripo 做纽扣、Lovart 换背景、TapNow 生成视频。"></button>
+   <p>可以把 <b>MCP（模型上下文协议）想成 AI 助手的标准插口</b>。助手这一端叫客户端，软件通过 MCP 服务器提供工具。接好后，助手能查到有哪些工具、各自需要什么输入，再按你的授权去调用。</p>
+   <p>比如你说「用 Tripo 做一颗纽扣」，助手可以选择建模工具，工具背后又可能调用模型 API。要把纽扣放进你打开的 Blender 场景，还需要另行连接并授权能操作这个场景的工具。</p>
   </article>
+ </div>
+ <div class="lab" id="api-settings">
+  <div class="labhead"><span>实验 03　/　读懂模型设置</span><span class="mono">本地模拟 · 不发送请求</span></div>
+  <h3>第一次接模型，这几项怎么填？</h3>
+  <p>以 Tripo 中国站的图生 3D 接口为例。点选任意一行，看看该去哪里找它。这里展示的是设置示意，所有内容只读。</p>
+  <div class="settingsGrid">
+   <div id="apiFields" role="group" aria-label="模型 API 设置示意">
+    <button type="button" data-item="url" aria-pressed="false"><span>Base URL</span><code>https://openapi.tripo3d.com/v3</code></button>
+    <button type="button" data-item="model" aria-pressed="false"><span>Model</span><code>v3.5-20261108</code></button>
+    <button type="button" data-item="key" aria-pressed="true"><span>API Key</span><code>••••••••　示意</code></button>
+    <button type="button" data-item="input" aria-pressed="false"><span>Input</span><code>蓝花纽扣.webp</code></button>
+   </div>
+   <div class="fieldNote">
+    <div id="fieldHelp" aria-live="polite"></div>
+    <button type="button" class="textlink" id="tryApi">模拟调用一次 →</button>
+   </div>
+  </div>
+  <div id="localReceipt" hidden><b>模拟返回　/　任务编号 028</b><p>调用已被受理。程序凭这个编号查询进度，完成后再取回模型。编号用来查这一次任务，API Key 用来验证调用权限。这里没有上传图片，也没有扣费。</p></div>
+  <p class="keyCare"><b>投屏前，先遮住 Key。</b>真实密钥留在受保护的服务端，不发到聊天、作业截图、网页前端或 GitHub。泄露后立即在控制台停用旧密钥，创建新密钥并检查用量。</p>
+  <div class="pins"><span class="mono">TRIPO API</span><a href="https://developers.tripo3d.com/zh/docs/generation-image-to-model/standard" target="_blank" rel="noopener noreferrer">模型与接口地址 ↗</a><a href="https://developers.tripo3d.com/zh/docs/authentication" target="_blank" rel="noopener noreferrer">如何创建和保管 Key ↗</a></div>
+ </div>
+ <div class="how" id="mcp-tools">
+  <div>
+   <span class="kicker">MCP　/　连接软件</span>
+   <h3>插口接上以后，<br>能让 AI 做什么？</h3>
+   <p>在支持 MCP 的 AI 助手里添加官方连接器或插件。需要填写地址时，用软件提供的 MCP 服务器地址。核对账号和权限后，按提示授权。先问它「你现在能用这个软件的哪些工具？」再试这三个任务。</p>
+   <p><b>连接不一定要手填 Key。</b>例如 Tripo Studio 的远程 MCP 支持用浏览器登录授权。实际生成可能消耗账户积分，先核对素材、数量和费用。</p>
+  </div>
+  <div class="toolExamples">
+   <article>
+    <h4>Tripo <span>把蓝花做成纽扣</span></h4>
+    <p>请用 Tripo 做一颗钴蓝色五瓣树脂纽扣，橙色花心留两个贯通孔。先列出可用的建模和导出工具，等我确认后再生成并导出 GLB。</p>
+    <div><button type="button" class="textlink copyTask" aria-label="复制 Tripo 指令">复制指令</button><a href="https://www.tripo3d.ai/help/mcp/getting-started-with-tripo-studio-mcp" target="_blank" rel="noopener noreferrer">Studio 连接指南 ↗</a></div>
+   </article>
+   <article>
+    <h4>Lovart <span>给衬衫换背景</span></h4>
+    <p>请用 Lovart 把我提供的蓝花衬衫白底图换成浅灰摄影棚背景。保留领型、纽扣、细条纹和胸花。先说明会用什么工具，等我确认后再出一张图。</p>
+    <div><button type="button" class="textlink copyTask" aria-label="复制 Lovart 指令">复制指令</button><a href="https://chatgpt.com/plugins/plugin_asdk_app_6ad1caa9f70c8191a877e4e776047d41?open_in_app=" target="_blank" rel="noopener noreferrer">ChatGPT 插件页 ↗</a></div>
+   </article>
+   <article>
+    <h4>TapNow <span>让海风吹动衣摆</span></h4>
+    <p>用我提供的海边照片做首帧，固定机位，只让白布和衬衫下摆随风轻摆。请先用 TapNow 查询可用的视频模型，估算生成一条短片需要多少 Tapies，等我确认后再生成。</p>
+    <div><button type="button" class="textlink copyTask" aria-label="复制 TapNow 指令">复制指令</button><a href="https://docs.tapnow.ai/zh/docs/mcp/add-a-custom-connector" target="_blank" rel="noopener noreferrer">添加连接器 ↗</a><a href="#first-frame">查看首帧 ↓</a></div>
+   </article>
+  </div>
+ </div>
+ <div class="process lab"><div class="labhead"><span>回顾　/　同一颗纽扣，三种做法</span><span class="mono">本地演示 · 不联网生成</span></div>
+  <div class="seg" id="routeBtns"><button data-route="web" aria-pressed="true">网页操作</button><button data-route="api" aria-pressed="false">模型 API</button><button data-route="mcp" aria-pressed="false">MCP 工具</button></div>
+  <div class="routeViz" id="routeViz"></div>
+  <div class="routeCaption"><div aria-live="polite" id="routeText"></div><button id="advance" class="roundNext">下一步 →</button></div>
  </div>
  <div class="how"><h3>进 Blender 后<br>先做三次检查</h3><ol><li><b>看结构。</b>切换到实体视图，旋转到背面。孔洞是否真的贯通？该分离的部件有没有粘连？切到线框，必要时清理网格或重新拓扑。</li><li><b>量尺寸。</b>导入 GLB 或 OBJ，按实物把扣子调到目标直径，例如 18 mm。检查单位，应用缩放后再沿门襟复制，侧面看有没有悬空或陷进布里。</li><li><b>看材质。</b>在同一盏灯下对照原来的扣子。生成图上画死的阴影要清理，反光交给材质和灯光。若要打样，回到实物验证孔径和受力。</li></ol></div>
 </section>

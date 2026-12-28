@@ -207,6 +207,29 @@ try{const saved=JSON.parse(localStorage.getItem('lt-clo04-steps')||'[]');boxes.f
 boxes.forEach(b=>b.onchange=count);
 $('#stepclear').onclick=()=>{boxes.forEach(b=>b.checked=false);count()};count();
 
+// These are read-only examples. Never collect a credential or send an API request.
+const fieldNotes={
+  url:['请求发到哪里？','Base URL 是服务的基础地址，具体功能还有自己的路径。图生 3D 用 POST /generation/image-to-model。软件只要基础地址时，填示例中的基础地址就够了。先核对服务商、地区和接口是否兼容。'],
+  model:['这次用哪个模型？','从服务商的模型列表里找准确的 ID。这里选了 Tripo H3.5，对应的版本名是 v3.5-20261108。同一个平台可以有多个模型，换模型前先确认它能接收你的输入。'],
+  key:['API Key 是什么？','它是服务商发给你的私密调用凭证。服务商用它识别调用方、检查权限，用量可能记到对应的项目或账户。在开发者控制台打开「API Keys」，选择「创建密钥」。课堂用示例即可，别把密钥写进提示词。'],
+  input:['模型要看什么？','这次提供的是一张背景干净的纽扣图。画面里的文件名只是示意，实际可以先上传图片，程序再把返回的文件标识交给模型。文生图模型通常还需要文字提示。']
+};
+function describeField(name){
+  const [title,body]=fieldNotes[name];
+  $('#fieldHelp').innerHTML='<h4>'+title+'</h4><p>'+body+'</p>';
+  refresh();
+}
+onSelect('#apiFields',button=>describeField(button.dataset.item));
+describeField('key');
+const receipt=$('#localReceipt'),tryApi=$('#tryApi');
+tryApi.setAttribute('aria-controls','localReceipt');
+tryApi.setAttribute('aria-expanded','false');
+tryApi.onclick=()=>{
+  receipt.hidden=!receipt.hidden;
+  tryApi.setAttribute('aria-expanded',String(!receipt.hidden));
+  tryApi.textContent=receipt.hidden?'模拟调用一次 →':'收起模拟结果 ↑';
+  refresh();
+};
 const routes={
  web:[
  ['准备参考图','拍摄花形纽扣的正面和侧面，用纯色背景。两张图要展示同一件东西，避免一个角度有孔，另一个角度没有。'],
@@ -214,15 +237,15 @@ const routes={
  ['生成预览','确认任务预计消耗的点数再提交。预览时旋转到背面，检查扣眼有无堵住、花瓣厚度是否合理。'],
  ['下载模型','导出 GLB，在 Blender 的文件菜单导入 glTF 2.0。按真实直径校准纽扣，再把它放到门襟上。']],
  api:[
- ['写程序','开发者阅读建模服务的接口文档，准备好图片、模型名和输出格式。密钥放在受保护的服务端，课堂网页里不放密钥。'],
- ['发送请求','程序按接口要求提交图片与参数。一次生成可能要等一会儿，所以服务可以先回一个任务编号。'],
- ['查询进度','程序用这个编号查看排队、生成或失败状态。遇到失败先看原因，避免反复提交产生额外费用。'],
- ['读取结果','任务完成后取回模型文件。要让模型自动排到衬衫上，可以再用 Blender Python API 设置纽扣的位置和间距。']],
+ ['选服务','你在做一款设计工具，想加一个图生 3D 按钮。先找提供这种模型的服务商，读接口文档，核对基础地址与功能路径。'],
+ ['选模型','从支持图生 3D 的模型列表里选择一个版本，填入对应的模型 ID。准备一张清晰的纽扣参考图。'],
+ ['验证权限','服务端从安全存储里读取 API Key。Tripo 要求把它放在请求头中，和模型名称、参考图分开传递。'],
+ ['取回模型','服务接收请求后先返回任务编号。程序凭编号查询进度，完成后再取回模型文件。']],
  mcp:[
- ['提出要求','对已连接工具的 AI 应用说「请先列出有哪些纽扣建模工具，估算点数，等我确认后再生成」。'],
- ['发现工具','应用里的 MCP 客户端向已连接的服务器询问工具清单。模型根据工具描述和输入格式选择能处理参考图的那一个。'],
- ['授权调用','核对要上传的图片和费用后再同意调用。MCP 服务器可以转交请求给建模 API，随后把任务编号或结果交还给应用。'],
- ['检查结果','如果只拿到任务编号，就用查询工具或到平台查看进度。任务完成后下载模型。要自动导入场景，还要确认应用已连接并获准使用 Blender 工具。']]
+ ['接入工具','在支持 MCP 的助手里添加 Tripo Studio 的官方连接，按提示登录并授权。连接地址和模型 API 的基础地址用于不同的设置。'],
+ ['查看能力','先问助手「你能用 Tripo 做什么？」它可以查询已连接的工具和输入要求。能读取一张图，不一定意味着它能把图片传给另一款软件。'],
+ ['调用软件','描述纽扣的材质、形状和两个穿线孔。先核对工具、生成数量和积分消耗，确认后由助手调用建模工具。'],
+ ['验收结果','拿到 GLB 后，在 Blender 里检查背面与穿线孔。若还想让助手直接排扣，需要再连接可以操作该场景的工具。']]
 };
 let route='web', stage=0;
 function renderRoute(){
@@ -239,22 +262,30 @@ const types=[['3D','做一个配件'],['图片','设计一张图'],['视频','�
 $('#directory').innerHTML=types.map(([kind,title])=>'<div class="modelGroup"><h3>'+kind+'<span>'+title+'</span></h3><div>'+
  catalog.tools.filter(t=>t.kind===kind).map(t=>'<article class="model"><div class="modelLinks"><h4>'+t.model+'</h4>'+links(t.url,t.platform,'textlink')+'</div><p>'+t.example+'</p><p class="review"><b>检查</b>　'+t.check+'</p>'+links(t.source,'模型说明')+'</article>').join('')+'</div></div>').join('');
 $('#refList').innerHTML=catalog.refs.map(r=>links(r.url,r.title,'doclink')).join('');
-$('#copy').onclick=async()=>{
-  const t=$('#promptText').textContent;
-  try{await navigator.clipboard.writeText(t);$('#copy').textContent='已复制 ✓'}
-  catch{
-    const selection=window.getSelection(), range=document.createRange();
-    range.selectNodeContents($('#promptText'));selection.removeAllRanges();selection.addRange(range);
-    let ok=false;try{ok=document.execCommand('copy')}catch{}
-    $('#copy').textContent=ok?'已复制 ✓':'已选中，请复制';
-  }
-  setTimeout(()=>$('#copy').textContent='复制提示词 ↗',2400);
-};
+function bindCopy(button,source){
+  const original=button.textContent;
+  let timer;
+  button.onclick=async()=>{
+    clearTimeout(timer);
+    try{await navigator.clipboard.writeText(source.textContent);button.textContent='已复制 ✓'}
+    catch{
+      const selection=window.getSelection(),range=document.createRange();
+      range.selectNodeContents(source);selection.removeAllRanges();selection.addRange(range);
+      let ok=false;try{ok=document.execCommand('copy')}catch{}
+      button.textContent=ok?'已复制 ✓':'已选中，请复制';
+    }
+    timer=setTimeout(()=>button.textContent=original,2400);
+  };
+}
+bindCopy($('#copy'),$('#promptText'));
+$$('.copyTask').forEach(button=>bindCopy(button,button.closest('article').querySelector('p')));
 const questions=[
  ['蓝花只画在前胸，背后却也出现了一朵。你会先看哪里？',['相机焦距','前后片的 UV 岛','面料克重'],1,'前后片如果读取同一块图案，就会一起出现蓝花。把 UV 岛分开，重新烘焙颜色图，再检查正反面。'],
  ['把法线强度从 1 改到 0，什么最可能消失？',['织纹的细小明暗','衣摆的大褶皱','蓝花本身的颜色'],0,'法线贴图改变着色使用的方向。大褶皱已经是几何的一部分，蓝花的颜色则来自颜色图。'],
  ['同学要在 Blender 中重新布光，还要保留 CLO 模拟好的每一帧裙摆。交哪份？',['单帧 OBJ','纸样 DXF','Alembic 缓存和贴图'],2,'ABC 可以把随时间变化的表面交给下一位同学。交接前核对帧率、起始帧和比例。'],
  ['换电脑后布料变成亮粉色。第一步做什么？',['检查贴图路径','重画纸样','提高灯光亮度'],0,'先找回缺失文件，再把可打包的贴图存进工程。材质找不到图片时，重新布光也帮不上忙。'],
+ ['投屏演示模型设置时，哪一项必须遮住？',['公开的基础地址','公开的模型名','自己的 API Key'],2,'密钥是调用凭证。别人拿到后可能使用你的额度。投屏时用占位符，泄露后及时停用并检查用量。'],
+ ['你想让助手直接用 TapNow 把衬衫照做成视频。第一步该检查什么？',['助手有没有连接并获准使用 TapNow 视频工具','把 TapNow 的网页地址填进模型名','把密钥写进视频提示词'],0,'MCP 像一个标准插口。先确认软件已连接、授权有效、视频工具可用，再让助手估算消耗。'],
  ['AI 能回答建模问题，为什么还不能把扣子放进你当前的 Blender 场景？',['只要换一种提示词就可以','还需连接并授权能操作该场景的工具','把图片转成 PDF 就行'],1,'模型需要实际可用的工具和操作许可。MCP 可以约定工具怎样被发现与调用，连接本身并不自动授予所有权限。']
 ];
 let q=0, score=0;

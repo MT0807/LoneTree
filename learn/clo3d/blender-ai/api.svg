@@ -1,13 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
      width="720" height="612" viewBox="0 0 720 612" role="img" aria-labelledby="title desc">
-  <title id="title">图生 3D 建模服务的调用示例</title>
-  <desc id="desc">你的程序向建模服务提交纽扣参考图。建模服务向你的程序返回任务编号 028。你的程序向建模服务用 028 查询进度。建模服务向你的程序完成后返回下载链接。</desc>
+  <title id="title">通过模型 API 接入图生 3D 服务</title>
+  <desc id="desc">设计工具的后端把带有密钥的请求发往 API 地址。请求指定模型并提供参考图，模型服务返回任务编号，完成后可取回结果。</desc>
   <defs>
     <style>
       text {fill:#182c46;text-anchor:middle;font:500 29px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
       .agent {font-size:31px;font-weight:600}
       .plate {font:bold 67px "Helvetica Neue",Arial,sans-serif;letter-spacing:-2px;fill:#103fbb}
-      .num {font:600 21px "SFMono-Regular",Consolas,monospace;fill:white}
+      .label {font-weight:600;fill:#103fbb;text-anchor:start}
+      .value {text-anchor:start}
+      .cable {stroke:#103fbb;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
       .ink {stroke:#19335d;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
     </style>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
@@ -29,7 +31,7 @@
   <path fill="#edf3fb" d="M0 0h720v612H0z"/>
   <path fill="url(#grid)" d="M0 0h720v612H0z"/>
   <path d="M16 24h16m-8-8v16m664-8h16m-8-8v16M16 588h16m-8-8v16" fill="none" stroke="#526889" stroke-width="2"/>
-  <text class="plate" x="360" y="139">API</text>
+  <text class="plate" x="360" y="115">API</text>
   <!-- Script window, image input and model output on a turntable. -->
   <g class="ink">
     <rect x="49" y="58" width="188" height="128" rx="11" fill="#97afd7"/>
@@ -54,43 +56,25 @@
     <use xlink:href="#flower" fill="#082573" transform="translate(0 6) scale(1.62 1.14) rotate(-12)"/>
     <use xlink:href="#button" transform="scale(1.62 1.14) rotate(-12)"/>
   </g>
-  <text class="agent" x="134" y="238">你的程序</text>
-  <text class="agent" x="586" y="238">建模服务</text>
-  <path d="M134 258v300M586 258v300" stroke="#657e9d" stroke-width="2.2" stroke-dasharray="6 7"/>
-  <g>
-    <text x="360" y="287">提交纽扣参考图</text>
-    <g stroke="#1246bd" stroke-linejoin="round" stroke-linecap="round" fill="none">
-      <path d="M134 306H586" stroke-width="3.2"/>
-      <path d="M573 297l13 9 -13 9" stroke-width="4"/>
+  <path d="M272 148h176m-15-12 15 12-15 12" class="cable"/>
+  <text class="agent" x="134" y="234">设计工具</text>
+  <text class="agent" x="586" y="234">模型服务</text>
+  <g class="ink">
+    <rect x="49" y="275" width="622" height="276" rx="16" fill="#afc4e3"/>
+    <rect x="43" y="268" width="622" height="276" rx="16" fill="#fff"/>
+    <path d="M43 337h622M43 406h622M43 475h622" stroke="#c7d3e2" stroke-width="2"/>
+    <g fill="none" stroke="#1246bd" stroke-width="4">
+      <circle cx="90" cy="303" r="18"/><ellipse cx="90" cy="303" rx="8" ry="18"/><path d="M72 303h36"/>
+      <path d="M71 363l19-11 19 11v20l-19 11-19-11Zm0 0 19 11 19-11m-19 11v20"/>
+      <rect x="70" y="495" width="40" height="30" rx="3"/><path d="M71 517l10-9 11 9 7-6 10 9"/><circle cx="98" cy="503" r="2"/>
     </g>
-    <circle cx="134" cy="306" r="17" fill="#1246bd"/>
-    <text x="134" y="313" class="num">1</text>
+    <path d="M88 443a13 13 0 1 1 0-10h23v9h-6v6h-7v-5Z" fill="#ff7626" stroke="#ae3504"/>
+    <circle cx="75" cy="438" r="3" fill="#fff" stroke="none"/>
   </g>
-  <g>
-    <text x="360" y="371">返回任务编号 028</text>
-    <g stroke="#bf430c" stroke-linejoin="round" stroke-linecap="round" fill="none">
-      <path d="M586 390H134" stroke-width="3.2"/>
-      <path d="M147 381l-13 9 13 9" stroke-width="4"/>
-    </g>
-    <circle cx="586" cy="390" r="17" fill="#bf430c"/>
-    <text x="586" y="397" class="num">2</text>
-  </g>
-  <g>
-    <text x="360" y="455">用 028 查询进度</text>
-    <g stroke="#1246bd" stroke-linejoin="round" stroke-linecap="round" fill="none">
-      <path d="M134 474H586" stroke-width="3.2"/>
-      <path d="M573 465l13 9 -13 9" stroke-width="4"/>
-    </g>
-    <circle cx="134" cy="474" r="17" fill="#1246bd"/>
-    <text x="134" y="481" class="num">3</text>
-  </g>
-  <g>
-    <text x="360" y="539">完成后返回下载链接</text>
-    <g stroke="#bf430c" stroke-linejoin="round" stroke-linecap="round" fill="none">
-      <path d="M586 558H134" stroke-width="3.2"/>
-      <path d="M147 549l-13 9 13 9" stroke-width="4"/>
-    </g>
-    <circle cx="586" cy="558" r="17" fill="#bf430c"/>
-    <text x="586" y="565" class="num">4</text>
+  <g class="labels">
+    <text x="136" y="313" class="label">URL</text><text x="312" y="313" class="value">发给哪个服务？</text>
+    <text x="136" y="382" class="label">Model</text><text x="312" y="382" class="value">选哪个模型？</text>
+    <text x="136" y="451" class="label" style="fill:#ba3f09">API Key</text><text x="312" y="451" class="value">如何验证调用权限？</text>
+    <text x="136" y="520" class="label">Input</text><text x="312" y="520" class="value">交给它什么素材？</text>
   </g>
 </svg>
