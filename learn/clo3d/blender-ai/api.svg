@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="720" height="612" viewBox="0 0 720 612" role="img" aria-labelledby="title desc">
+  <title id="title">图生 3D 建模服务的调用示例</title>
+  <desc id="desc">你的程序向建模服务提交纽扣参考图。建模服务向你的程序返回任务编号 028。你的程序向建模服务用 028 查询进度。建模服务向你的程序完成后返回下载链接。</desc>
+  <defs>
+    <style>
+      text {fill:#182c46;text-anchor:middle;font:500 29px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+      .agent {font-size:31px;font-weight:600}
+      .plate {font:bold 67px "Helvetica Neue",Arial,sans-serif;letter-spacing:-2px;fill:#103fbb}
+      .num {font:600 21px "SFMono-Regular",Consolas,monospace;fill:white}
+      .ink {stroke:#19335d;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#8096b4" stroke-opacity=".19" stroke-width="1.2"/>
+    </pattern>
+    <linearGradient id="rim" x2=".25" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#cbdbf2"/></linearGradient>
+    <linearGradient id="blue" x2=".33" y2="1"><stop stop-color="#4288ff"/><stop offset=".48" stop-color="#1448d1"/><stop offset="1" stop-color="#0b2e99"/></linearGradient>
+    <g id="flower">
+      <ellipse cy="-24" rx="16" ry="27"/><ellipse cy="-24" rx="16" ry="27" transform="rotate(72)"/>
+      <ellipse cy="-24" rx="16" ry="27" transform="rotate(144)"/><ellipse cy="-24" rx="16" ry="27" transform="rotate(216)"/>
+      <ellipse cy="-24" rx="16" ry="27" transform="rotate(288)"/>
+    </g>
+    <g id="button">
+      <use xlink:href="#flower" fill="url(#blue)"/>
+      <circle r="15.5" fill="#ff671e"/>
+      <g fill="#0c2459"><circle cx="-7" r="3.7"/><circle cx="7" r="3.7"/></g>
+    </g>
+  </defs>
+  <path fill="#edf3fb" d="M0 0h720v612H0z"/>
+  <path fill="url(#grid)" d="M0 0h720v612H0z"/>
+  <path d="M16 24h16m-8-8v16m664-8h16m-8-8v16M16 588h16m-8-8v16" fill="none" stroke="#526889" stroke-width="2"/>
+  <text class="plate" x="360" y="139">API</text>
+  <!-- Script window, image input and model output on a turntable. -->
+  <g class="ink">
+    <rect x="49" y="58" width="188" height="128" rx="11" fill="#97afd7"/>
+    <rect x="42" y="51" width="188" height="128" rx="11" fill="url(#rim)"/>
+    <path d="M42 77h188M66 64h1m12 0h1m12 0h1" stroke-width="4"/>
+    <path d="M77 107l-16 14 16 14m32-28 16 14-16 14m-9-37-14 47" fill="none" stroke="#154ac2" stroke-width="6"/>
+    <g transform="translate(197 137) rotate(9)">
+      <rect x="-47" y="-48" width="94" height="99" rx="3" fill="white"/>
+      <use xlink:href="#button" stroke="none" transform="scale(.78)"/>
+    </g>
+    <g transform="translate(586 145)">
+      <path d="M-98-14v27c0 40 196 40 196 0v-27Z" fill="#789fdb"/>
+      <ellipse cy="-14" rx="98" ry="33" fill="url(#rim)"/>
+      <path d="M-69 24l21 4m104 0 7-1 7-2" stroke="#16335d" stroke-width="5"/>
+      <path d="M-29 30h1" stroke="#fff" stroke-width="6"/>
+      <path d="M-17 31h1" stroke="#ff6b14" stroke-width="6"/>
+    </g>
+  </g>
+  <g transform="translate(586 88)" stroke="none">
+    <use xlink:href="#flower" fill="#384f79" opacity=".24" transform="translate(0 41) scale(1.52 .64) rotate(-12)"/>
+    <use xlink:href="#flower" fill="#082573" transform="translate(0 11) scale(1.62 1.14) rotate(-12)"/>
+    <use xlink:href="#flower" fill="#082573" transform="translate(0 6) scale(1.62 1.14) rotate(-12)"/>
+    <use xlink:href="#button" transform="scale(1.62 1.14) rotate(-12)"/>
+  </g>
+  <text class="agent" x="134" y="238">你的程序</text>
+  <text class="agent" x="586" y="238">建模服务</text>
+  <path d="M134 258v300M586 258v300" stroke="#657e9d" stroke-width="2.2" stroke-dasharray="6 7"/>
+  <g>
+    <text x="360" y="287">提交纽扣参考图</text>
+    <g stroke="#1246bd" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <path d="M134 306H586" stroke-width="3.2"/>
+      <path d="M573 297l13 9 -13 9" stroke-width="4"/>
+    </g>
+    <circle cx="134" cy="306" r="17" fill="#1246bd"/>
+    <text x="134" y="313" class="num">1</text>
+  </g>
+  <g>
+    <text x="360" y="371">返回任务编号 028</text>
+    <g stroke="#bf430c" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <path d="M586 390H134" stroke-width="3.2"/>
+      <path d="M147 381l-13 9 13 9" stroke-width="4"/>
+    </g>
+    <circle cx="586" cy="390" r="17" fill="#bf430c"/>
+    <text x="586" y="397" class="num">2</text>
+  </g>
+  <g>
+    <text x="360" y="455">用 028 查询进度</text>
+    <g stroke="#1246bd" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <path d="M134 474H586" stroke-width="3.2"/>
+      <path d="M573 465l13 9 -13 9" stroke-width="4"/>
+    </g>
+    <circle cx="134" cy="474" r="17" fill="#1246bd"/>
+    <text x="134" y="481" class="num">3</text>
+  </g>
+  <g>
+    <text x="360" y="539">完成后返回下载链接</text>
+    <g stroke="#bf430c" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <path d="M586 558H134" stroke-width="3.2"/>
+      <path d="M147 549l-13 9 13 9" stroke-width="4"/>
+    </g>
+    <circle cx="586" cy="558" r="17" fill="#bf430c"/>
+    <text x="586" y="565" class="num">4</text>
+  </g>
+</svg>

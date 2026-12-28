@@ -6,8 +6,8 @@
 <meta name="description" content="一件蓝花衬衫，从纸样、UV、印花与材质，到跨软件导出、AI 建模与影像。可操作的数字服装课堂。">
 <meta name="theme-color" content="#f7f7f3">
 <link rel="icon" href="../../../assets/paperclip-favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="book.css?v=photos">
-<script defer src="catalog.js"></script><script defer src="weave.js"></script><script defer src="book.js?v=photos"></script>
+<link rel="stylesheet" href="book.css?v=routes2">
+<script defer src="catalog.js"></script><script defer src="weave.js"></script><script defer src="book.js?v=routes2"></script>
 </head>
 <body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
@@ -196,7 +196,20 @@
   <div class="routeViz" id="routeViz"></div>
   <div class="routeCaption"><div aria-live="polite" id="routeText"></div><button id="advance" class="roundNext">下一步 →</button></div>
  </div>
- <div class="columns"><article><h3>API　应用程序编程接口</h3><p>一个程序按另一个程序规定的方式发出请求、接收结果。比如把图片交给建模服务，拿到任务编号，稍后用编号查询进度，完成后下载模型。不同服务要求的字段、身份验证和计费方式会有差异。</p><p>API 也能在自己电脑里工作。Blender 的 Python API 可以读取一个纽扣的尺寸，再复制它，沿着门襟排成一列。</p></article><article><h3>MCP　模型上下文协议</h3><p>支持 MCP 的 AI 应用通过客户端连接服务器，先了解有哪些工具、各需要什么输入，再按用户授权调用。服务器背后可以继续使用建模平台的 API。一个负责约定 AI 怎样找到工具，一个负责具体程序怎样办事。</p><p>例如，接入了 Tripo 的工具可以提交建模任务。想把结果自动放进当前 Blender 场景，还得另有可用的 Blender 工具并允许它操作。只有聊天窗口时，仍需手动导入。</p></article></div>
+ <div class="columns plate" id="api-mcp">
+  <article id="api">
+   <h3>API　应用程序编程接口</h3>
+   <button class="enlarge" type="button" aria-label="放大查看 API 建模请求和回复"><img src="api.svg" width="720" height="612" loading="lazy" decoding="async" alt="API 建模示例。程序提交纽扣参考图，建模服务返回编号 028。程序用编号查询，任务完成后收到下载链接。"></button>
+   <p><b>拿到 028，就能把纽扣放进 Blender 吗？</b>在这个例子里，028 是任务编号。程序用它查询这一次生成的进度，等服务返回下载链接，再取回模型文件。</p>
+   <p>API 约定了程序之间怎样发出请求、接收结果。它也能在本机工作。导入纽扣后，可以用 Blender 的 Python API 读取直径，再沿着门襟等距复制。</p>
+  </article>
+  <article id="mcp">
+   <h3>MCP　模型上下文协议</h3>
+   <button class="enlarge" type="button" aria-label="放大查看 MCP 工具发现和调用"><img src="mcp.svg" width="720" height="612" loading="lazy" decoding="async" alt="MCP 建模示例。AI 应用先获取工具清单和参数，经用户确认后调用建模工具，服务器返回任务编号或结果。"></button>
+   <p><b>AI 怎么知道自己能做这颗纽扣？</b>应用里的 MCP 客户端先向服务器查询工具清单。看到有图生 3D 工具和它需要的参数后，应用就能按你的授权调用它。</p>
+   <p>这两张图可以连起来看。MCP 服务器在第 3 步收到请求后，可以通过前面讲的建模 API 提交参考图。要让 AI 把纽扣排进当前场景，还得连接并授权能操作 Blender 的工具。</p>
+  </article>
+ </div>
  <div class="how"><h3>进 Blender 后<br>先做三次检查</h3><ol><li><b>看结构。</b>切换到实体视图，旋转到背面。孔洞是否真的贯通？该分离的部件有没有粘连？切到线框，必要时清理网格或重新拓扑。</li><li><b>量尺寸。</b>导入 GLB 或 OBJ，按实物把扣子调到目标直径，例如 18 mm。检查单位，应用缩放后再沿门襟复制，侧面看有没有悬空或陷进布里。</li><li><b>看材质。</b>在同一盏灯下对照原来的扣子。生成图上画死的阴影要清理，反光交给材质和灯光。若要打样，回到实物验证孔径和受力。</li></ol></div>
 </section>
 <section id="models" data-name="3D、图片与视频模型" class="chapter wrap">
@@ -204,12 +217,12 @@
  <div class="intro"><h2>下一步想做什么？</h2><p>模型负责生成，平台提供操作界面。同一个平台可以放好几个模型。下面按任务列出课堂示例，点平台名去实际操作。部分功能需要登录或消耗点数，模型版本和可用地区以平台显示为准。</p></div>
  <div id="directory"></div>
  <div class="plate" id="first-frame">
-  <span class="kicker">FIG. 07　/　图生视频 · AI 概念首帧</span>
+  <span class="kicker">FIG. 07　/　图生视频 · Midjourney 首帧</span>
   <h3>如果风只有一秒，画面里什么会先动？</h3>
-  <button type="button" class="enlarge" aria-label="放大查看海边露台上穿蓝花条纹衬衫的模特，左侧白布迎风扬起"><img src="editorial.webp" alt="海边露台上穿蓝花条纹衬衫的模特，左侧白布迎风扬起" width="1672" height="941" loading="lazy" decoding="async"></button>
-  <div class="sceneCaption"><p>先选一个会动的细节，再选一个一定要保持不变的细节。</p><a href="editorial.webp" download="blue-flower.webp" class="textlink">下载首帧图 ↓</a></div>
+  <button type="button" class="enlarge" aria-label="放大查看低机位仰拍海边露台，模特穿着蓝花条纹衬衫，左侧白布随风扬起"><img src="editorial.webp?v=mj" alt="低机位仰拍海边露台，模特穿着蓝花条纹衬衫，左侧白布随风扬起" width="1456" height="816" loading="lazy" decoding="async"></button>
+  <div class="sceneCaption"><p>先选一个会动的细节，再选一个一定要保持不变的细节。</p><a href="editorial.webp?v=mj" download="blue-flower.webp" class="textlink">下载首帧图 ↓</a></div>
  </div>
- <div class="prompt"><span class="mono">STUDIO BRIEF　/　图生视频</span><p id="promptText">以海边露台上的蓝花衬衫照为首帧。固定机位，模特站在原地，视线不变。一阵短促的海风吹起画面左侧的白布，发梢和衣摆轻轻摆动，随后自然落下。保持门襟、纽扣数量、条纹方向和蓝花在胸前的位置不变。</p><button class="textlink" id="copy">复制提示词 ↗</button></div>
+ <div class="prompt"><span class="mono">STUDIO BRIEF　/　图生视频</span><p id="promptText">以这张照片为首帧，保持低机位仰拍和胶片颗粒。镜头固定，模特一只手插在裤袋里，站姿和视线不变。海风从画面右侧吹来，左侧白布鼓起一道波浪，发梢和衬衫下摆随风轻摆，随后慢慢落回。保持胸前的五瓣蓝花、橙色花心、细竖条纹和纽扣数量不变。</p><button class="textlink" id="copy">复制提示词 ↗</button></div>
  <p class="watch">挑出开头、中间、结尾三帧，数一次纽扣，再沿着条纹看一遍。若花离开门襟的距离突然改变，先检查生成结果是否漂移。需要精确验证版型和布料运动时，回到三维模拟或实拍。</p>
 </section>
 <section id="review" data-name="课堂自测与练习" class="chapter wrap">

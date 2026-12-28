@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="720" height="612" viewBox="0 0 720 612" role="img" aria-labelledby="title desc">
+  <title id="title">通过 MCP 发现并调用建模工具</title>
+  <desc id="desc">AI 应用向MCP 服务器请求工具清单。MCP 服务器向AI 应用列出工具和所需参数。AI 应用向MCP 服务器确认后调用建模工具。MCP 服务器向AI 应用返回任务编号或结果。</desc>
+  <defs>
+    <style>
+      text {fill:#182c46;text-anchor:middle;font:500 29px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+      .agent {font-size:31px;font-weight:600}
+      .plate {font:bold 67px "Helvetica Neue",Arial,sans-serif;letter-spacing:-2px;fill:#103fbb}
+      .num {font:600 21px "SFMono-Regular",Consolas,monospace;fill:white}
+      .ink {stroke:#19335d;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#8096b4" stroke-opacity=".19" stroke-width="1.2"/>
+    </pattern>
+    <linearGradient id="rim" x2=".25" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#cbdbf2"/></linearGradient>
+    <linearGradient id="blue" x2=".33" y2="1"><stop stop-color="#4288ff"/><stop offset=".48" stop-color="#1448d1"/><stop offset="1" stop-color="#0b2e99"/></linearGradient>
+    <g id="flower">
+      <ellipse cy="-24" rx="16" ry="27"/><ellipse cy="-24" rx="16" ry="27" transform="rotate(72)"/>
+      <ellipse cy="-24" rx="16" ry="27" transform="rotate(144)"/><ellipse cy="-24" rx="16" ry="27" transform="rotate(216)"/>
+      <ellipse cy="-24" rx="16" ry="27" transform="rotate(288)"/>
+    </g>
+    <g id="button">
+      <use xlink:href="#flower" fill="url(#blue)"/>
+      <circle r="15.5" fill="#ff671e"/>
+      <g fill="#0c2459"><circle cx="-7" r="3.7"/><circle cx="7" r="3.7"/></g>
+    </g>
+  </defs>
+  <path fill="#f2f3ed" d="M0 0h720v612H0z"/>
+  <path fill="url(#grid)" d="M0 0h720v612H0z"/>
+  <path d="M16 24h16m-8-8v16m664-8h16m-8-8v16M16 588h16m-8-8v16" fill="none" stroke="#526889" stroke-width="2"/>
+  <text class="plate" x="360" y="139">MCP</text>
+  <!-- Chat bubble with the user's reference, and an illustrated tool rack. -->
+  <g class="ink">
+    <path d="M72 45h122q20 0 20 20v62q0 20-20 20h-74l-40 32v-32h-8q-20 0-20-20V65q0-20 20-20Z" fill="#a0b9df" transform="translate(7 7)"/>
+    <path d="M72 45h122q20 0 20 20v62q0 20-20 20h-74l-40 32v-32h-8q-20 0-20-20V65q0-20 20-20Z" fill="url(#rim)"/>
+    <use xlink:href="#button" stroke="none" transform="translate(100 97) scale(.74)"/>
+    <path d="M148 83h44m-44 21h28" fill="none" stroke-width="6"/>
+    <path d="M201 110q4 36 38 40-34 4-38 41-4-37-38-41 34-4 38-40Z" fill="#ff6b26"/>
+    <path d="M236 94v19m-9-10h18" stroke-width="4"/>
+    <rect x="502" y="40" width="178" height="148" rx="13" fill="#8ca9d6"/>
+    <rect x="495" y="33" width="178" height="148" rx="13" fill="url(#rim)"/>
+    <path d="M515 61h12m18 0h98m-128 91h12m18 0h98" stroke-width="5"/>
+    <rect x="478" y="78" width="197" height="57" rx="8" fill="#1548c5"/>
+    <path d="M502 96l16-8 16 8v19l-16 9-16-9Zm0 0 16 9 16-9m-16 9v19" fill="none" stroke="#fff"/>
+    <path d="M550 100h79m-79 14h48" stroke="#f5faff" stroke-width="5"/>
+    <path d="M621 112l11 64 14-18 15 22 12-9-16-21 21-7Z" fill="#ff742f"/>
+  </g>
+  <text class="agent" x="134" y="238">AI 应用</text>
+  <text class="agent" x="586" y="238">MCP 服务器</text>
+  <path d="M134 258v300M586 258v300" stroke="#657e9d" stroke-width="2.2" stroke-dasharray="6 7"/>
+  <g>
+    <text x="360" y="287">请求工具清单</text>
+    <g stroke="#1246bd" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <path d="M134 306H586" stroke-width="3.2"/>
+      <path d="M573 297l13 9 -13 9" stroke-width="4"/>
+    </g>
+    <circle cx="134" cy="306" r="17" fill="#1246bd"/>
+    <text x="134" y="313" class="num">1</text>
+  </g>
+  <g>
+    <text x="360" y="371">列出工具和所需参数</text>
+    <g stroke="#bf430c" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <path d="M586 390H134" stroke-width="3.2"/>
+      <path d="M147 381l-13 9 13 9" stroke-width="4"/>
+    </g>
+    <circle cx="586" cy="390" r="17" fill="#bf430c"/>
+    <text x="586" y="397" class="num">2</text>
+  </g>
+  <g>
+    <text x="360" y="455">确认后调用建模工具</text>
+    <g stroke="#1246bd" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <path d="M134 474H586" stroke-width="3.2"/>
+      <path d="M573 465l13 9 -13 9" stroke-width="4"/>
+    </g>
+    <circle cx="134" cy="474" r="17" fill="#1246bd"/>
+    <text x="134" y="481" class="num">3</text>
+  </g>
+  <g>
+    <text x="360" y="539">返回任务编号或结果</text>
+    <g stroke="#bf430c" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <path d="M586 558H134" stroke-width="3.2"/>
+      <path d="M147 549l-13 9 13 9" stroke-width="4"/>
+    </g>
+    <circle cx="586" cy="558" r="17" fill="#bf430c"/>
+    <text x="586" y="565" class="num">4</text>
+  </g>
+</svg>
